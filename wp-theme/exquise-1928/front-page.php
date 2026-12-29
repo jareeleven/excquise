@@ -57,6 +57,14 @@ $btn2u = exquise_get('exquise_hero_btn2_url', home_url('/notre-histoire/'));
     <a class="scroll-cue" href="#marque" aria-label="Défiler"><span class="scroll-cue-line"></span><span data-i18n="hero.scroll">Défiler</span></a>
   </section>
 
+
+  <!-- Flavor marquee -->
+  <div class="flavor-marquee" aria-hidden="true">
+    <div class="flavor-marquee-track">
+      <span><i class="dot"></i>Ananas</span><span><i class="dot"></i>Citron</span><span><i class="dot"></i>Fraise</span><span><i class="dot"></i>Orange</span><span><i class="dot"></i>Menthe</span><span><i class="dot"></i>Pomme Verte</span><span><i class="dot"></i>Bitter</span><span><i class="dot"></i>Cassis</span><span><i class="dot"></i>Grenadine</span><span><i class="dot"></i>Pêche</span><span><i class="dot"></i>Cerise</span><span><i class="dot"></i>Framboise</span><span><i class="dot"></i>Depuis 1928</span>
+      <span><i class="dot"></i>Ananas</span><span><i class="dot"></i>Citron</span><span><i class="dot"></i>Fraise</span><span><i class="dot"></i>Orange</span><span><i class="dot"></i>Menthe</span><span><i class="dot"></i>Pomme Verte</span><span><i class="dot"></i>Bitter</span><span><i class="dot"></i>Cassis</span><span><i class="dot"></i>Grenadine</span><span><i class="dot"></i>Pêche</span><span><i class="dot"></i>Cerise</span><span><i class="dot"></i>Framboise</span><span><i class="dot"></i>Depuis 1928</span>
+    </div>
+  </div>
   <!-- MARQUE -->
   <section class="section marque" id="marque">
     <div class="container marque-grid">
@@ -115,8 +123,8 @@ $btn2u = exquise_get('exquise_hero_btn2_url', home_url('/notre-histoire/'));
             ?>
             <article class="product-card reveal" data-cat="<?php echo esc_attr($cat); ?>" style="--accent:<?php echo esc_attr($accent); ?>;<?php echo $hidden?'display:none;':''; ?>">
               <div class="product-card-media">
-                <div class="product-card-bg"></div>
-                <div class="product-fizz" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+                <div class="product-card-bg"></div><div class="shine"></div>
+                <div class="product-fizz" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div><div class="product-hover"><span>Découvrir</span></div>
                 <img src="<?php echo esc_url($img); ?>" alt="<?php the_title_attribute(); ?>" class="product-img" loading="lazy" />
                 <div class="product-card-tag"><?php echo $cat==='sirops' ? 'Sirop' : 'Soda'; ?></div>
               </div>
@@ -152,7 +160,7 @@ $btn2u = exquise_get('exquise_hero_btn2_url', home_url('/notre-histoire/'));
           ];
           foreach ($fallback as $p): $hidden = $p[0]==='sirops' ? 'display:none;' : ''; ?>
             <article class="product-card reveal" data-cat="<?php echo esc_attr($p[0]); ?>" style="--accent:<?php echo esc_attr($p[6]); ?>;<?php echo $hidden; ?>">
-              <div class="product-card-media"><div class="product-card-bg"></div><div class="product-fizz" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div><img src="<?php echo esc_url($p[5]); ?>" alt="<?php echo esc_attr($p[1]); ?>" class="product-img" loading="lazy" /><div class="product-card-tag"><?php echo $p[0]==='sirops'?'Sirop':'Soda'; ?></div></div>
+              <div class="product-card-media"><div class="product-card-bg"></div><div class="shine"></div><div class="product-fizz" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div><div class="product-hover"><span>Découvrir</span></div><img src="<?php echo esc_url($p[5]); ?>" alt="<?php echo esc_attr($p[1]); ?>" class="product-img" loading="lazy" /><div class="product-card-tag"><?php echo $p[0]==='sirops'?'Sirop':'Soda'; ?></div></div>
               <div class="product-card-body"><p class="product-flavor"><?php echo esc_html($p[2]); ?></p><h3 class="product-name"><?php echo esc_html($p[1]); ?></h3><p class="product-desc"><?php echo esc_html($p[3]); ?></p><span class="product-formats"><?php echo esc_html($p[4]); ?></span></div>
             </article>
           <?php endforeach;

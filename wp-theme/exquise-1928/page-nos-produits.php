@@ -11,6 +11,14 @@ get_header(); ?>
     <p class="hero-sub" style="opacity:1;max-width:600px;">Sodas pétillants et sirops authentiques — chaque recette L'EXQUISE porte l'empreinte d'un savoir-faire né à Tlemcen en 1928.</p>
   </div>
 </section>
+
+  <!-- Flavor marquee -->
+  <div class="flavor-marquee" aria-hidden="true">
+    <div class="flavor-marquee-track">
+      <span><i class="dot"></i>Ananas</span><span><i class="dot"></i>Citron</span><span><i class="dot"></i>Fraise</span><span><i class="dot"></i>Orange</span><span><i class="dot"></i>Menthe</span><span><i class="dot"></i>Pomme Verte</span><span><i class="dot"></i>Bitter</span><span><i class="dot"></i>Cassis</span><span><i class="dot"></i>Grenadine</span><span><i class="dot"></i>Pêche</span><span><i class="dot"></i>Cerise</span><span><i class="dot"></i>Framboise</span><span><i class="dot"></i>Depuis 1928</span>
+      <span><i class="dot"></i>Ananas</span><span><i class="dot"></i>Citron</span><span><i class="dot"></i>Fraise</span><span><i class="dot"></i>Orange</span><span><i class="dot"></i>Menthe</span><span><i class="dot"></i>Pomme Verte</span><span><i class="dot"></i>Bitter</span><span><i class="dot"></i>Cassis</span><span><i class="dot"></i>Grenadine</span><span><i class="dot"></i>Pêche</span><span><i class="dot"></i>Cerise</span><span><i class="dot"></i>Framboise</span><span><i class="dot"></i>Depuis 1928</span>
+    </div>
+  </div>
 <section class="section catalog-section" id="catalogue">
   <div class="container">
     <?php
@@ -26,7 +34,7 @@ get_header(); ?>
           $accent = get_post_meta(get_the_ID(),'exquise_accent',true) ?: '#C9A46A';
         ?>
         <article class="product-card reveal" style="--accent:<?php echo esc_attr($accent); ?>;">
-          <div class="product-card-media"><div class="product-card-bg"></div><div class="product-fizz" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div><img src="<?php echo esc_url($img); ?>" alt="<?php the_title_attribute(); ?>" class="product-img" loading="lazy"><div class="product-card-tag"><?php echo esc_html($label); ?></div></div>
+          <div class="product-card-media"><div class="product-card-bg"></div><div class="shine"></div><div class="product-fizz" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div><div class="product-hover"><span>Découvrir</span></div><img src="<?php echo esc_url($img); ?>" alt="<?php the_title_attribute(); ?>" class="product-img" loading="lazy"><div class="product-card-tag"><?php echo esc_html($label); ?></div></div>
           <div class="product-card-body"><p class="product-flavor"><?php echo esc_html($flavor); ?></p><h3 class="product-name"><?php the_title(); ?></h3><p class="product-desc"><?php echo esc_html($desc); ?></p><?php if($formats): ?><span class="product-formats"><?php echo esc_html($formats); ?></span><?php endif; ?></div>
         </article>
         <?php endwhile; wp_reset_postdata(); ?>
@@ -82,10 +90,10 @@ get_header(); ?>
         ['Framboise','Gourmand & intense',"Un fruit rouge très prisé dont L'EXQUISE a su magnifier l'arôme.",'Plastique 0,9L',EXQUISE_URI.'/assets/produits/fichier_produit_348.jpg','#D2527F'],
       ];
       echo '<div class="catalog-group" id="sodas"><div class="catalog-group-head reveal"><div><p class="eyebrow"><span class="line"></span>Gamme</p><h2 class="section-title">Sodas <em>pétillants.</em></h2></div><p>Des boissons gazeuses iconiques, élaborées avec une eau d\'exception et des arômes soigneusement sélectionnés.</p></div><div class="product-grid product-grid--full">';
-      foreach($static_sodas as $p){ echo '<article class="product-card reveal" style="--accent:'.$p[5].';"><div class="product-card-media"><div class="product-card-bg"></div><div class="product-fizz" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div><img src="'.esc_url($p[4]).'" alt="'.esc_attr($p[0]).'" class="product-img" loading="lazy"><div class="product-card-tag">Soda</div></div><div class="product-card-body"><p class="product-flavor">'.esc_html($p[1]).'</p><h3 class="product-name">'.esc_html($p[0]).'</h3><p class="product-desc">'.esc_html($p[2]).'</p><span class="product-formats">'.esc_html($p[3]).'</span></div></article>'; }
+      foreach($static_sodas as $p){ echo '<article class="product-card reveal" style="--accent:'.$p[5].';"><div class="product-card-media"><div class="product-card-bg"></div><div class="shine"></div><div class="product-fizz" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div><div class="product-hover"><span>Découvrir</span></div><img src="'.esc_url($p[4]).'" alt="'.esc_attr($p[0]).'" class="product-img" loading="lazy"><div class="product-card-tag">Soda</div></div><div class="product-card-body"><p class="product-flavor">'.esc_html($p[1]).'</p><h3 class="product-name">'.esc_html($p[0]).'</h3><p class="product-desc">'.esc_html($p[2]).'</p><span class="product-formats">'.esc_html($p[3]).'</span></div></article>'; }
       echo '</div></div>';
       echo '<div class="catalog-group" id="sirops"><div class="catalog-group-head reveal"><div><p class="eyebrow"><span class="line"></span>Gamme</p><h2 class="section-title">Sirops <em>authentiques.</em></h2></div><p>Des sirops à la tradition préservée, riches en arômes, à diluer dans de l\'eau fraîche.</p></div><div class="product-grid product-grid--full">';
-      foreach($static_sirops as $p){ echo '<article class="product-card reveal" style="--accent:'.$p[5].';"><div class="product-card-media"><div class="product-card-bg"></div><div class="product-fizz" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div><img src="'.esc_url($p[4]).'" alt="'.esc_attr($p[0]).'" class="product-img" loading="lazy"><div class="product-card-tag">Sirop</div></div><div class="product-card-body"><p class="product-flavor">'.esc_html($p[1]).'</p><h3 class="product-name">'.esc_html($p[0]).'</h3><p class="product-desc">'.esc_html($p[2]).'</p><span class="product-formats">'.esc_html($p[3]).'</span></div></article>'; }
+      foreach($static_sirops as $p){ echo '<article class="product-card reveal" style="--accent:'.$p[5].';"><div class="product-card-media"><div class="product-card-bg"></div><div class="shine"></div><div class="product-fizz" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div><div class="product-hover"><span>Découvrir</span></div><img src="'.esc_url($p[4]).'" alt="'.esc_attr($p[0]).'" class="product-img" loading="lazy"><div class="product-card-tag">Sirop</div></div><div class="product-card-body"><p class="product-flavor">'.esc_html($p[1]).'</p><h3 class="product-name">'.esc_html($p[0]).'</h3><p class="product-desc">'.esc_html($p[2]).'</p><span class="product-formats">'.esc_html($p[3]).'</span></div></article>'; }
       echo '</div></div>';
     }
     ?>
