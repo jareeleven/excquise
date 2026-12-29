@@ -62,10 +62,12 @@
   const indicators = $$('.indicator[data-slide]');
   const heroSub = $('#heroSub');
   const heroSubs = [
-    "Faites le plein de saveurs — Authentique, Naturelle … EXQUISE.",
-    "L'instant fraîcheur — Pétillante, Saine ... EXQUISE.",
-    "Submergez vos sens.",
-    "Depuis 90 ans, que du bonheur ! Douce, Aimante."
+    "Soda Orange — L'éclat méditerranéen, intense et rafraîchissant.",
+    "Soda Citron — Une fraîcheur pétillante, vive et naturelle.",
+    "Soda Pomme Verte — Le croquant fruité, léger et désaltérant.",
+    "Soda Cassis — L'intensité fruitée, profonde et gourmande.",
+    "Soda Pomme Rouge — La douceur fruitée, généreuse et rafraîchissante.",
+    "Soda Bitter — Le caractère affirmé, entre amertume et élégance."
   ];
   let currentSlide = 0;
   let sliderTimer = null;
