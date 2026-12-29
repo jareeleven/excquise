@@ -1758,3 +1758,102 @@ body { background: radial-gradient(ellipse at top, #FFF9F0 0%, #F7F3EC 35%, #F1E
   .splash-card figcaption span { font-size: 30px; }
   .splash-card--big figcaption span { font-size: 38px; }
 }
+
+
+/* ====== BOTTLES: frameless / transparent-feel ====== */
+.products .product-card,
+.catalog-section .product-card{
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  overflow: visible;
+}
+.products .product-card:hover,
+.catalog-section .product-card:hover{
+  transform: translateY(-10px);
+  box-shadow: none;
+}
+.product-card-media{
+  background: transparent !important;
+  border: none;
+  overflow: visible;
+  aspect-ratio: 4/5.2;
+}
+.product-card-media::before,
+.product-card-media::after{ display:none !important; }
+.product-card-bg{
+  width: 280px; height: 280px; top: 18%;
+  opacity: .22;
+  filter: blur(26px);
+}
+.product-card:hover .product-card-bg{ opacity:.42; transform: translateX(-50%) scale(1.15); }
+.product-img{
+  mix-blend-mode: multiply; /* removes white bg visually on light background */
+  filter: drop-shadow(0 28px 28px rgba(20,18,16,0.22)) saturate(1.08) contrast(1.02);
+  width: 92%;
+  height: 92%;
+  transform-origin: center bottom;
+}
+.product-card:hover .product-img{
+  transform: translateY(-16px) scale(1.05);
+  filter: drop-shadow(0 36px 34px rgba(20,18,16,0.28)) saturate(1.12) contrast(1.03);
+}
+.product-card-body{
+  background: transparent;
+  padding: 18px 8px 10px;
+  text-align: center;
+}
+.product-flavor{ justify-content:center; }
+.product-formats{
+  border-top: none;
+  justify-content:center;
+  padding-top: 10px;
+}
+.product-formats::before{ display:none; }
+.product-card-tag{
+  top: 8px; left: 50%; transform: translateX(-50%);
+  background: rgba(255,255,255,0.75);
+  color:#5A544D;
+  border:1px solid rgba(20,18,16,0.08);
+}
+.product-hover span{ background: rgba(20,18,16,0.86); color:#fff; }
+
+/* floating idle animation */
+@keyframes bottleFloat {
+  0%,100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-8px) rotate(-0.4deg); }
+}
+.product-card .product-img{ animation: bottleFloat 5.5s ease-in-out infinite; }
+.product-card:nth-child(2) .product-img{ animation-delay: .4s; }
+.product-card:nth-child(3) .product-img{ animation-delay: .8s; }
+.product-card:nth-child(4) .product-img{ animation-delay: 1.2s; }
+.product-card:nth-child(5) .product-img{ animation-delay: 1.6s; }
+.product-card:nth-child(6) .product-img{ animation-delay: 2s; }
+.product-card:hover .product-img{ animation-play-state: paused; }
+
+/* reveal animations - multiple effects */
+.reveal { opacity:0; transform: translateY(40px) scale(.96); filter: blur(6px); transition: opacity .9s ease, transform .9s cubic-bezier(.22,1,.36,1), filter .9s ease; }
+.reveal.visible { opacity:1; transform: translateY(0) scale(1); filter: blur(0); }
+.product-card.reveal { transform: translateY(50px) scale(.92) rotate(-1deg); }
+.product-card.reveal.visible { transform: translateY(0) scale(1) rotate(0deg); }
+.splash-card.reveal { transform: scale(.92); filter: blur(8px); }
+.splash-card.reveal.visible { transform: scale(1); filter: blur(0); }
+.news-card.reveal { transform: translateY(40px) perspective(800px) rotateX(6deg); transform-origin: top; }
+.news-card.reveal.visible { transform: translateY(0) perspective(800px) rotateX(0); }
+
+/* showcase cinematic */
+.splash-card{ border-radius: 10px; }
+.splash-card::before{
+  content:''; position:absolute; inset:0; z-index:2;
+  background: linear-gradient(120deg, rgba(201,164,106,0.18), transparent 40%);
+  opacity:0; transition: opacity .5s ease;
+}
+.splash-card:hover::before{ opacity:1; }
+.splash-card figcaption span{
+  display:inline-block;
+  transform: translateY(18px); opacity:.85;
+  transition: transform .5s ease, opacity .5s ease;
+}
+.splash-card:hover figcaption span{ transform: translateY(0); opacity:1; }
+.splash-card img{ transition: transform 1.2s cubic-bezier(.22,1,.36,1), filter .7s ease; }
+.splash-card:hover img{ transform: scale(1.06); filter:saturate(1.18) contrast(1.06) brightness(1.02); }
