@@ -346,6 +346,15 @@
     if (saved && i18n[saved]) setLang(saved);
   } catch(e) {}
 
+
+  /* ---------- BACK TO TOP ---------- */
+  const backToTop = document.getElementById('backToTop');
+  if (backToTop) {
+    const toggleTop = () => backToTop.classList.toggle('visible', window.scrollY > 500);
+    window.addEventListener('scroll', toggleTop, { passive: true });
+    toggleTop();
+    backToTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+  }
   /* ---------- CONTACT FORM (WP AJAX + mailto fallback) ---------- */
   const form = $('#contactForm');
   const formStatus = $('#formStatus');
