@@ -80,7 +80,8 @@
     if (heroSub) {
       heroSub.style.opacity = '0';
       setTimeout(() => {
-        heroSub.textContent = heroSubs[currentSlide] || heroSubs[0];
+        const fromSlide = slides[currentSlide] && slides[currentSlide].dataset ? slides[currentSlide].dataset.label : null;
+        heroSub.textContent = fromSlide || heroSubs[currentSlide] || heroSubs[0];
         heroSub.style.opacity = '1';
       }, 250);
     }
