@@ -1,8 +1,8 @@
 <?php get_header();
-$hero1 = exquise_img('exquise_hero_slide_1', EXQUISE_URI . '/assets/images/fichier_produit_387.jpg');
-$hero2 = exquise_img('exquise_hero_slide_2', EXQUISE_URI . '/assets/images/fichier_produit_386.jpg');
-$hero3 = exquise_img('exquise_hero_slide_3', EXQUISE_URI . '/assets/images/fichier_produit_384.jpg');
-$hero4 = exquise_img('exquise_hero_slide_4', EXQUISE_URI . '/assets/images/fichier_produit_388.jpg');
+$hero1 = exquise_img('exquise_hero_slide_1', EXQUISE_URI . '/assets/images/splash-collage.png');
+$hero2 = exquise_img('exquise_hero_slide_2', EXQUISE_URI . '/assets/images/splash-orange.png');
+$hero3 = exquise_img('exquise_hero_slide_3', EXQUISE_URI . '/assets/images/splash-citron.png');
+$hero4 = exquise_img('exquise_hero_slide_4', EXQUISE_URI . '/assets/images/splash-pomme-verte.png');
 $eyebrow = exquise_get('exquise_hero_eyebrow', 'Depuis 1928 • Tlemcen');
 $t1 = exquise_get('exquise_hero_title_top', "L'art de la");
 $t2 = exquise_get('exquise_hero_title_main', 'soif authentique.');
@@ -70,7 +70,7 @@ $btn2u = exquise_get('exquise_hero_btn2_url', home_url('/notre-histoire/'));
     <div class="container marque-grid">
       <div class="marque-visual reveal">
         <div class="marque-visual-frame">
-          <img src="<?php echo esc_url(exquise_img('exquise_marque_image', EXQUISE_URI . '/assets/images/fichier_produit_388.jpg')); ?>" alt="L'Exquise - Depuis 1928" class="marque-img" />
+          <img src="<?php echo esc_url(exquise_img('exquise_marque_image', EXQUISE_URI . '/assets/images/splash-pomme-verte.png')); ?>" alt="L'Exquise - Depuis 1928" class="marque-img" />
           <div class="marque-badge">
             <span class="marque-badge-top">Depuis</span>
             <span class="marque-badge-year"><?php echo esc_html(exquise_get('exquise_marque_badge','1928')); ?></span>
@@ -176,7 +176,7 @@ $btn2u = exquise_get('exquise_hero_btn2_url', home_url('/notre-histoire/'));
   <!-- SIGNATURE BANNER -->
   <section class="signature-banner">
     <div class="signature-banner-media" aria-hidden="true">
-      <img src="<?php echo esc_url(EXQUISE_URI . '/assets/images/fichier_produit_386.jpg'); ?>" alt="" />
+      <img src="<?php echo esc_url(EXQUISE_URI . '/assets/images/splash-orange.png'); ?>" alt="" />
       <div class="signature-banner-overlay"></div>
     </div>
     <div class="container signature-banner-inner reveal">
@@ -257,7 +257,7 @@ $btn2u = exquise_get('exquise_hero_btn2_url', home_url('/notre-histoire/'));
       </div>
       <div class="partner-cta-visual reveal">
         <div class="partner-card">
-          <img src="<?php echo esc_url(EXQUISE_URI.'/assets/images/fichier_produit_384.jpg'); ?>" alt="Boissons L'Exquise" />
+          <img src="<?php echo esc_url(EXQUISE_URI.'/assets/images/splash-citron.png'); ?>" alt="Boissons L'Exquise" />
           <div class="partner-card-overlay"><div class="partner-card-inner"><img src="<?php echo esc_url(EXQUISE_URI.'/assets/images/logo-white2.png'); ?>" alt="L'Exquise" class="partner-card-logo" /><p>Tlemcen, Algérie</p></div></div>
         </div>
       </div>
