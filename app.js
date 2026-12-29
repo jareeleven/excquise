@@ -72,10 +72,58 @@
   let currentSlide = 0;
   let sliderTimer = null;
 
+  const flash = document.getElementById('heroFlash');
+  const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let isTransitioning = false;
+
+  function flavorFlashColor(slide){
+    const f = (slide && slide.dataset && slide.dataset.flavor) || '';
+    const map = {
+      'orange': '#FFB14A',
+      'citron': '#F2F06A',
+      'pomme-verte': '#9AF06A',
+      'cassis': '#D07AE8',
+      'pomme-rouge': '#FF6A5A',
+      'bitter': '#FF4A4A'
+    };
+    return map[f] || (slide ? getComputedStyle(slide).getPropertyValue('--glow').trim() : '#FFD36A') || '#FFD36A';
+  }
+
   function goToSlide(index) {
     if (!slides.length) return;
-    currentSlide = (index + slides.length) % slides.length;
-    slides.forEach((s, i) => s.classList.toggle('active', i === currentSlide));
+    const next = (index + slides.length) % slides.length;
+    if (next === currentSlide) return;
+    if (isTransitioning) return;
+    const prev = currentSlide;
+    currentSlide = next;
+
+    // cinematic flash transition
+    if (flash && !reduceMotion) {
+      isTransitioning = true;
+      flash.style.setProperty('--flash-color', flavorFlashColor(slides[next]));
+      flash.classList.remove('play');
+      // force reflow
+      void flash.offsetWidth;
+      flash.classList.add('play');
+
+      // outgoing slide motion
+      if (slides[prev]) {
+        slides[prev].classList.add('flash-exit');
+      }
+      // incoming
+      slides[next].classList.add('active','flash-enter');
+
+      setTimeout(() => {
+        if (slides[prev]) {
+          slides[prev].classList.remove('active','flash-exit');
+        }
+        slides[next].classList.remove('flash-enter');
+        isTransitioning = false;
+      }, 1600);
+    } else {
+      slides.forEach((s, i) => s.classList.toggle('active', i === currentSlide));
+    }
+
     indicators.forEach((b, i) => b.classList.toggle('active', i === currentSlide));
     if (heroSub) {
       heroSub.style.opacity = '0';
@@ -99,7 +147,14 @@
     });
   });
   if (slides.length) {
-    goToSlide(0);
+    // initial state (no flash)
+    slides.forEach((sl,i)=>sl.classList.toggle('active', i===0));
+    indicators.forEach((b,i)=>b.classList.toggle('active', i===0));
+    if (heroSub) {
+      const fromSlide = slides[0] && slides[0].dataset ? slides[0].dataset.label : null;
+      heroSub.textContent = fromSlide || heroSubs[0] || '';
+    }
+    currentSlide = 0;
     startSlider();
   }
 

@@ -2127,3 +2127,126 @@ body { background: radial-gradient(ellipse at top, #FFF9F0 0%, #F7F3EC 35%, #F1E
 @media (max-width: 640px){
   .splash-visual{ width: min(88vw, 380px); height: 46%; top: 9%; }
 }
+
+
+/* ===== FLASH SPEED TRANSITION (cinematic, slow-motion premium) ===== */
+.hero-flash{
+  position:absolute; inset:0; z-index:30; pointer-events:none;
+  opacity:0; overflow:hidden;
+  --flash-color:#FFD36A;
+}
+.hero-flash.play{ opacity:1; }
+.flash-bolt{
+  position:absolute; top:45%; left:-20%; width:60%; height:3px;
+  background: linear-gradient(90deg, transparent, #fff 20%, var(--flash-color) 50%, #fff 80%, transparent);
+  box-shadow: 0 0 20px 6px var(--flash-color), 0 0 60px 18px rgba(255,255,255,0.35);
+  transform: skewX(-18deg) translateX(-120%);
+  opacity:0;
+}
+.flash-glow{
+  position:absolute; inset:0;
+  background: radial-gradient(ellipse 60% 45% at 60% 50%, rgba(255,255,255,0.95) 0%, var(--flash-color) 18%, transparent 65%);
+  opacity:0; mix-blend-mode: screen;
+}
+.flash-streaks span{
+  position:absolute; height:2px; left:-30%; width:45%;
+  background: linear-gradient(90deg, transparent, var(--flash-color), rgba(255,255,255,0.9), transparent);
+  opacity:0; border-radius:999px;
+  box-shadow: 0 0 12px var(--flash-color);
+}
+.flash-streaks span:nth-child(1){ top:22%; width:55%; height:2px; }
+.flash-streaks span:nth-child(2){ top:36%; width:35%; height:1px; }
+.flash-streaks span:nth-child(3){ top:48%; width:60%; height:3px; }
+.flash-streaks span:nth-child(4){ top:58%; width:40%; height:2px; }
+.flash-streaks span:nth-child(5){ top:70%; width:50%; height:1px; }
+.flash-streaks span:nth-child(6){ top:30%; width:25%; height:2px; }
+.flash-particles i{
+  position:absolute; width:6px; height:6px; border-radius:50%;
+  background:#fff; box-shadow:0 0 10px 4px var(--flash-color);
+  opacity:0;
+}
+.flash-particles i:nth-child(1){ top:30%; left:55%; }
+.flash-particles i:nth-child(2){ top:45%; left:62%; }
+.flash-particles i:nth-child(3){ top:60%; left:58%; }
+.flash-particles i:nth-child(4){ top:38%; left:70%; }
+.flash-particles i:nth-child(5){ top:52%; left:48%; }
+.flash-particles i:nth-child(6){ top:66%; left:68%; }
+.flash-particles i:nth-child(7){ top:25%; left:45%; }
+.flash-particles i:nth-child(8){ top:72%; left:52%; }
+.flash-particles i:nth-child(9){ top:42%; left:75%; }
+.flash-particles i:nth-child(10){ top:56%; left:40%; }
+.flash-particles i:nth-child(11){ top:34%; left:35%; }
+.flash-particles i:nth-child(12){ top:64%; left:78%; }
+
+/* play animation */
+.hero-flash.play .flash-glow{
+  animation: flashGlow 1.6s cubic-bezier(.22,1,.36,1) forwards;
+}
+@keyframes flashGlow{
+  0%{opacity:0;}
+  8%{opacity:.95;}
+  18%{opacity:.25;}
+  35%{opacity:.55;}
+  100%{opacity:0;}
+}
+.hero-flash.play .flash-bolt{
+  animation: flashBolt 1.2s cubic-bezier(.16,1,.3,1) forwards;
+}
+@keyframes flashBolt{
+  0%{transform:skewX(-18deg) translateX(-120%); opacity:0;}
+  10%{opacity:1;}
+  60%{opacity:1;}
+  100%{transform:skewX(-18deg) translateX(260%); opacity:0;}
+}
+.hero-flash.play .flash-streaks span:nth-child(1){ animation: streakRun 1.1s .02s cubic-bezier(.16,1,.3,1) forwards; }
+.hero-flash.play .flash-streaks span:nth-child(2){ animation: streakRun 0.9s .08s cubic-bezier(.16,1,.3,1) forwards; }
+.hero-flash.play .flash-streaks span:nth-child(3){ animation: streakRun 1.2s .0s cubic-bezier(.16,1,.3,1) forwards; }
+.hero-flash.play .flash-streaks span:nth-child(4){ animation: streakRun 1.0s .12s cubic-bezier(.16,1,.3,1) forwards; }
+.hero-flash.play .flash-streaks span:nth-child(5){ animation: streakRun 1.15s .06s cubic-bezier(.16,1,.3,1) forwards; }
+.hero-flash.play .flash-streaks span:nth-child(6){ animation: streakRun 0.85s .15s cubic-bezier(.16,1,.3,1) forwards; }
+@keyframes streakRun{
+  0%{ transform: translateX(0) scaleX(0.6); opacity:0; }
+  8%{ opacity:1; }
+  100%{ transform: translateX(260vw) scaleX(1.4); opacity:0; }
+}
+.hero-flash.play .flash-particles i{
+  animation: particleBurst 1.4s cubic-bezier(.16,1,.3,1) forwards;
+}
+.flash-particles i:nth-child(2){ animation-delay:.05s; }
+.flash-particles i:nth-child(3){ animation-delay:.1s; }
+.flash-particles i:nth-child(4){ animation-delay:.08s; }
+.flash-particles i:nth-child(5){ animation-delay:.12s; }
+.flash-particles i:nth-child(6){ animation-delay:.15s; }
+.flash-particles i:nth-child(7){ animation-delay:.06s; }
+.flash-particles i:nth-child(8){ animation-delay:.14s; }
+.flash-particles i:nth-child(9){ animation-delay:.09s; }
+.flash-particles i:nth-child(10){ animation-delay:.11s; }
+.flash-particles i:nth-child(11){ animation-delay:.04s; }
+.flash-particles i:nth-child(12){ animation-delay:.16s; }
+@keyframes particleBurst{
+  0%{ transform: translate(0,0) scale(1); opacity:0; }
+  10%{ opacity:1; }
+  100%{ transform: translate(220px, -30px) scale(0); opacity:0; }
+}
+
+/* slide cinematic enter/exit */
+.hero-v2 .hero-slide.flash-exit{
+  opacity:0 !important;
+  transform: translateX(-60px) scale(1.03) skewX(-2deg) !important;
+  filter: blur(2px) brightness(1.4) saturate(0.5) !important;
+  transition: all .45s cubic-bezier(.55,0,1,.45) !important;
+}
+.hero-v2 .hero-slide.flash-enter{
+  animation: flashEnter 1.5s cubic-bezier(.16,1,.3,1) both;
+}
+@keyframes flashEnter{
+  0%{ opacity:0; transform: translateX(80px) scale(0.96) skewX(2deg); filter: brightness(1.8) saturate(0.4) blur(2px); }
+  20%{ opacity:1; filter: brightness(1.35) saturate(0.8) blur(0px); }
+  60%{ transform: translateX(0) scale(1.01) skewX(0deg); filter: brightness(1.05) saturate(1.05); }
+  100%{ opacity:1; transform: translateX(0) scale(1) skewX(0deg); filter: brightness(1) saturate(1); }
+}
+
+@media (prefers-reduced-motion: reduce){
+  .hero-flash, .hero-flash *{ animation:none !important; transition:none !important; }
+  .hero-v2 .hero-slide.flash-enter{ animation:none !important; }
+}
