@@ -1,720 +1,1453 @@
-<!DOCTYPE html>
-<html lang="fr">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="L'EXQUISE 1928 — Boissons et sirops authentiques depuis 1928 à Tlemcen, Algérie. Une marque centenaire, un savoir-faire transmis de génération en génération." />
-  <title>L'EXQUISE 1928 — Authentique depuis 1928</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css" />
-</head>
-<body>
-  <!-- INTRO / LOADER -->
-  <div id="intro" class="intro" aria-label="Introduction L'Exquise 1928">
-    <div class="intro-bg">
-      <span class="intro-bubble" style="--x:10%;--d:0s;--s:18px"></span>
-      <span class="intro-bubble" style="--x:22%;--d:1.2s;--s:10px"></span>
-      <span class="intro-bubble" style="--x:35%;--d:.4s;--s:26px"></span>
-      <span class="intro-bubble" style="--x:48%;--d:1.8s;--s:14px"></span>
-      <span class="intro-bubble" style="--x:62%;--d:.8s;--s:22px"></span>
-      <span class="intro-bubble" style="--x:75%;--d:1.5s;--s:12px"></span>
-      <span class="intro-bubble" style="--x:88%;--d:.2s;--s:20px"></span>
-      <span class="intro-bubble" style="--x:15%;--d:2.1s;--s:8px"></span>
-      <span class="intro-bubble" style="--x:55%;--d:2.4s;--s:9px"></span>
-      <span class="intro-bubble" style="--x:82%;--d:2s;--s:16px"></span>
-    </div>
-    <div class="intro-inner">
-      <p class="intro-eyebrow">Tlemcen &bull; Algérie</p>
-      <div class="intro-logo-wrap">
-        <div class="intro-glow"></div>
-        <img src="assets/images/logo-white2.png" alt="L'Exquise 1928" class="intro-logo" />
-      </div>
-      <div class="intro-line"><span></span></div>
-      <p class="intro-tag">L'authenticité depuis <span class="intro-year">1928</span></p>
-    </div>
-  </div>
-
-  <!-- HEADER -->
-  <header class="site-header" id="site-header">
-    <a class="brand" href="index.html" aria-label="Accueil L'Exquise">
-      <img src="assets/images/logo-white2.png" alt="L'Exquise 1928" class="brand-logo" />
-    </a>
-    <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mainNav">
-      <span></span><span></span>
-    </button>
-    <nav class="main-nav" id="mainNav">
-      <a href="index.html" class="nav-link active" data-i18n="nav.home">Accueil</a>
-      <a href="histoire.html" class="nav-link" data-i18n="nav.story">Notre Histoire</a>
-      <a href="produits.html" class="nav-link" data-i18n="nav.products">Nos Produits</a>
-      <a href="index.html#savoir-faire" class="nav-link" data-i18n="nav.craft">Savoir-faire</a>
-      <a href="index.html#actualites" class="nav-link" data-i18n="nav.news">Actualités</a>
-      <a href="contact.html" class="nav-link nav-link--cta" data-i18n="nav.contact">Contact</a>
-      <a class="wa-header" href="https://wa.me/21343276521" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 32 32" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M16.02 5.32c-5.87 0-10.64 4.77-10.64 10.64 0 1.87.49 3.7 1.43 5.31L5.29 26.7l5.58-1.47a10.6 10.6 0 0 0 5.14 1.31h.01c5.86 0 10.63-4.77 10.63-10.64 0-2.84-1.1-5.52-3.11-7.53a10.56 10.56 0 0 0-7.52-3.05Zm0 19.43h-.01a8.83 8.83 0 0 1-4.5-1.23l-.32-.19-3.31.87.88-3.23-.21-.33a8.82 8.82 0 0 1-1.36-4.68c0-4.87 3.97-8.84 8.85-8.84 2.36 0 4.58.92 6.25 2.6a8.78 8.78 0 0 1 2.59 6.25c0 4.87-3.97 8.84-8.84 8.84Zm4.85-6.62c-.27-.13-1.58-.78-1.83-.87-.25-.09-.43-.13-.61.13-.18.27-.7.87-.86 1.05-.16.18-.32.2-.59.07-.27-.13-1.13-.42-2.15-1.33-.79-.71-1.33-1.58-1.48-1.85-.16-.27-.02-.41.12-.55.12-.12.27-.32.4-.47.13-.16.18-.27.27-.45.09-.18.04-.34-.02-.47-.07-.13-.61-1.47-.84-2.01-.22-.53-.44-.46-.61-.47h-.52c-.18 0-.47.07-.72.34-.25.27-.95.93-.95 2.27 0 1.34.97 2.63 1.11 2.81.13.18 1.91 2.92 4.63 4.09.65.28 1.16.45 1.55.57.65.21 1.24.18 1.71.11.52-.08 1.58-.65 1.81-1.27.22-.63.22-1.16.16-1.27-.07-.11-.25-.18-.52-.31Z"/></svg></a>
-    </nav>
-    <div class="lang-switch" aria-label="Langue">
-      <button class="lang-btn active" data-lang="fr">FR</button>
-      <button class="lang-btn" data-lang="ar">AR</button>
-      <button class="lang-btn" data-lang="en">EN</button>
-    </div>
-  </header>
-
-  <!-- HERO -->
-  <section class="hero hero-v2" id="hero">
-    <div class="hero-media">
-      <div class="hero-slide active" data-flavor="orange" data-label="Soda Orange — L'éclat méditerranéen, intense et rafraîchissant." style="--bg1:#6A2200;--bg2:#D96A00;--bg3:#FFBE5A;--glow:#FF9A2A;--accent:#FFC06A;">
-        <div class="hero-scene">
-          <div class="scene-gradient"></div>
-          <div class="scene-noise"></div>
-          <div class="scene-glow scene-glow--a"></div>
-          <div class="scene-glow scene-glow--b"></div>
-          <div class="scene-rings"><span></span><span></span><span></span></div>
-          <div class="scene-fruits" aria-hidden="true">
-            <span class="fruit fruit--a" style="--fx:10%;--fy:18%;--fs:130px;--fc:var(--glow)"></span>
-            <span class="fruit fruit--b" style="--fx:76%;--fy:14%;--fs:100px;--fc:var(--accent)"></span>
-            <span class="fruit fruit--c" style="--fx:70%;--fy:70%;--fs:150px;--fc:var(--glow)"></span>
-            <span class="fruit fruit--d" style="--fx:18%;--fy:74%;--fs:80px;--fc:var(--accent)"></span>
-          </div>
-          <div class="hero-visual-stage">
-            <div class="splash-visual">
-              <div class="splash-visual-glow"></div>
-              <img src="assets/images/splash-orange.png" alt="Soda Orange L'Exquise" class="splash-visual-img" />
-            </div>
-            <div class="hero-bottle-wrap">
-            <div class="bottle-glow"></div>
-            <img src="assets/images/bottle-orange.png" alt="Soda Orange L'Exquise" class="hero-bottle" />
-            <div class="bottle-shadow"></div>
-          </div>
-          </div>
-        </div>
-      </div>
-      <div class="hero-slide" data-flavor="citron" data-label="Soda Citron — Une fraîcheur pétillante, vive et naturelle." style="--bg1:#1C3A10;--bg2:#7A9A18;--bg3:#EBDD4A;--glow:#DCEB52;--accent:#F3EC78;">
-        <div class="hero-scene">
-          <div class="scene-gradient"></div>
-          <div class="scene-noise"></div>
-          <div class="scene-glow scene-glow--a"></div>
-          <div class="scene-glow scene-glow--b"></div>
-          <div class="scene-rings"><span></span><span></span><span></span></div>
-          <div class="scene-fruits" aria-hidden="true">
-            <span class="fruit fruit--a" style="--fx:10%;--fy:18%;--fs:130px;--fc:var(--glow)"></span>
-            <span class="fruit fruit--b" style="--fx:76%;--fy:14%;--fs:100px;--fc:var(--accent)"></span>
-            <span class="fruit fruit--c" style="--fx:70%;--fy:70%;--fs:150px;--fc:var(--glow)"></span>
-            <span class="fruit fruit--d" style="--fx:18%;--fy:74%;--fs:80px;--fc:var(--accent)"></span>
-          </div>
-          <div class="hero-visual-stage">
-            <div class="splash-visual">
-              <div class="splash-visual-glow"></div>
-              <img src="assets/images/splash-citron.png" alt="Soda Citron L'Exquise" class="splash-visual-img" />
-            </div>
-            <div class="hero-bottle-wrap">
-            <div class="bottle-glow"></div>
-            <img src="assets/images/bottle-citron.png" alt="Soda Citron L'Exquise" class="hero-bottle" />
-            <div class="bottle-shadow"></div>
-          </div>
-          </div>
-        </div>
-      </div>
-      <div class="hero-slide" data-flavor="pomme-verte" data-label="Soda Pomme Verte — Le croquant fruité, léger et désaltérant." style="--bg1:#0E2A16;--bg2:#2F7D3D;--bg3:#A2DD62;--glow:#8FE86A;--accent:#C2F28A;">
-        <div class="hero-scene">
-          <div class="scene-gradient"></div>
-          <div class="scene-noise"></div>
-          <div class="scene-glow scene-glow--a"></div>
-          <div class="scene-glow scene-glow--b"></div>
-          <div class="scene-rings"><span></span><span></span><span></span></div>
-          <div class="scene-fruits" aria-hidden="true">
-            <span class="fruit fruit--a" style="--fx:10%;--fy:18%;--fs:130px;--fc:var(--glow)"></span>
-            <span class="fruit fruit--b" style="--fx:76%;--fy:14%;--fs:100px;--fc:var(--accent)"></span>
-            <span class="fruit fruit--c" style="--fx:70%;--fy:70%;--fs:150px;--fc:var(--glow)"></span>
-            <span class="fruit fruit--d" style="--fx:18%;--fy:74%;--fs:80px;--fc:var(--accent)"></span>
-          </div>
-          <div class="hero-visual-stage">
-            <div class="splash-visual">
-              <div class="splash-visual-glow"></div>
-              <img src="assets/images/splash-pomme-verte.png" alt="Soda Pomme Verte L'Exquise" class="splash-visual-img" />
-            </div>
-            <div class="hero-bottle-wrap">
-            <div class="bottle-glow"></div>
-            <img src="assets/images/bottle-pomme-verte.png" alt="Soda Pomme Verte L'Exquise" class="hero-bottle" />
-            <div class="bottle-shadow"></div>
-          </div>
-          </div>
-        </div>
-      </div>
-      <div class="hero-slide" data-flavor="cassis" data-label="Soda Cassis — L'intensité fruitée, profonde et gourmande." style="--bg1:#180A22;--bg2:#5A1E6A;--bg3:#C86ADE;--glow:#D07AE8;--accent:#E8A8F2;">
-        <div class="hero-scene">
-          <div class="scene-gradient"></div>
-          <div class="scene-noise"></div>
-          <div class="scene-glow scene-glow--a"></div>
-          <div class="scene-glow scene-glow--b"></div>
-          <div class="scene-rings"><span></span><span></span><span></span></div>
-          <div class="scene-fruits" aria-hidden="true">
-            <span class="fruit fruit--a" style="--fx:10%;--fy:18%;--fs:130px;--fc:var(--glow)"></span>
-            <span class="fruit fruit--b" style="--fx:76%;--fy:14%;--fs:100px;--fc:var(--accent)"></span>
-            <span class="fruit fruit--c" style="--fx:70%;--fy:70%;--fs:150px;--fc:var(--glow)"></span>
-            <span class="fruit fruit--d" style="--fx:18%;--fy:74%;--fs:80px;--fc:var(--accent)"></span>
-          </div>
-          <div class="hero-visual-stage">
-            <div class="splash-visual">
-              <div class="splash-visual-glow"></div>
-              <img src="assets/images/splash-cassis.png" alt="Soda Cassis L'Exquise" class="splash-visual-img" />
-            </div>
-            <div class="hero-bottle-wrap">
-            <div class="bottle-glow"></div>
-            <img src="assets/images/bottle-cassis.png" alt="Soda Cassis L'Exquise" class="hero-bottle" />
-            <div class="bottle-shadow"></div>
-          </div>
-          </div>
-        </div>
-      </div>
-      <div class="hero-slide" data-flavor="pomme-rouge" data-label="Soda Pomme Rouge — La douceur fruitée, généreuse et rafraîchissante." style="--bg1:#2A090A;--bg2:#A42422;--bg3:#F07A66;--glow:#FF7A6A;--accent:#FFAA98;">
-        <div class="hero-scene">
-          <div class="scene-gradient"></div>
-          <div class="scene-noise"></div>
-          <div class="scene-glow scene-glow--a"></div>
-          <div class="scene-glow scene-glow--b"></div>
-          <div class="scene-rings"><span></span><span></span><span></span></div>
-          <div class="scene-fruits" aria-hidden="true">
-            <span class="fruit fruit--a" style="--fx:10%;--fy:18%;--fs:130px;--fc:var(--glow)"></span>
-            <span class="fruit fruit--b" style="--fx:76%;--fy:14%;--fs:100px;--fc:var(--accent)"></span>
-            <span class="fruit fruit--c" style="--fx:70%;--fy:70%;--fs:150px;--fc:var(--glow)"></span>
-            <span class="fruit fruit--d" style="--fx:18%;--fy:74%;--fs:80px;--fc:var(--accent)"></span>
-          </div>
-          <div class="hero-visual-stage">
-            <div class="splash-visual">
-              <div class="splash-visual-glow"></div>
-              <img src="assets/images/splash-pomme-rouge.png" alt="Soda Pomme Rouge L'Exquise" class="splash-visual-img" />
-            </div>
-            <div class="hero-bottle-wrap">
-            <div class="bottle-glow"></div>
-            <img src="assets/images/bottle-pomme-rouge.png" alt="Soda Pomme Rouge L'Exquise" class="hero-bottle" />
-            <div class="bottle-shadow"></div>
-          </div>
-          </div>
-        </div>
-      </div>
-      <div class="hero-slide" data-flavor="bitter" data-label="Soda Bitter — Le caractère affirmé, entre amertume et élégance." style="--bg1:#1A090A;--bg2:#6A1118;--bg3:#D4A24A;--glow:#E8B85A;--accent:#F2D07A;">
-        <div class="hero-scene">
-          <div class="scene-gradient"></div>
-          <div class="scene-noise"></div>
-          <div class="scene-glow scene-glow--a"></div>
-          <div class="scene-glow scene-glow--b"></div>
-          <div class="scene-rings"><span></span><span></span><span></span></div>
-          <div class="scene-fruits" aria-hidden="true">
-            <span class="fruit fruit--a" style="--fx:10%;--fy:18%;--fs:130px;--fc:var(--glow)"></span>
-            <span class="fruit fruit--b" style="--fx:76%;--fy:14%;--fs:100px;--fc:var(--accent)"></span>
-            <span class="fruit fruit--c" style="--fx:70%;--fy:70%;--fs:150px;--fc:var(--glow)"></span>
-            <span class="fruit fruit--d" style="--fx:18%;--fy:74%;--fs:80px;--fc:var(--accent)"></span>
-          </div>
-          <div class="hero-visual-stage">
-            <div class="splash-visual">
-              <div class="splash-visual-glow"></div>
-              <img src="assets/images/splash-bitter.png" alt="Soda Bitter L'Exquise" class="splash-visual-img" />
-            </div>
-            <div class="hero-bottle-wrap">
-            <div class="bottle-glow"></div>
-            <img src="assets/images/bottle-bitter.png" alt="Soda Bitter L'Exquise" class="hero-bottle" />
-            <div class="bottle-shadow"></div>
-          </div>
-          </div>
-        </div>
-      </div>
-      <canvas class="hero-bubbles" id="heroBubbles" aria-hidden="true"></canvas>
-      <div class="hero-flash" id="heroFlash" aria-hidden="true">
-        <div class="flash-bolt"></div>
-        <div class="flash-streaks"><span></span><span></span><span></span><span></span><span></span><span></span></div>
-        <div class="flash-glow"></div>
-        <div class="flash-particles"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-      </div>
-    </div>
-
-    <div class="hero-content container">
-      <p class="eyebrow hero-eyebrow" data-i18n="hero.eyebrow"><span class="line"></span>Depuis 1928 &bull; Tlemcen</p>
-      <h1 class="hero-title">
-        <span class="hero-title-top" data-i18n="hero.title1">L'art de la</span>
-        <span class="hero-title-main" data-i18n="hero.title2">soif <em>authentique.</em></span>
-      </h1>
-      <p class="hero-sub" id="heroSub" data-i18n="hero.sub">Soda Orange — L'éclat méditerranéen, intense et rafraîchissant.</p>
-      <div class="hero-actions">
-        <a href="produits.html" class="btn btn-primary" data-i18n="hero.cta1">Découvrir nos boissons</a>
-        <a href="histoire.html" class="btn btn-ghost" data-i18n="hero.cta2">
-          <span class="btn-ghost-icon" aria-hidden="true">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M5 12h14m-6-5 5 5-5 5" stroke="currentColor" stroke-width="1.5"/></svg>
-          </span>
-          Notre histoire
-        </a>
-      </div>
-      <div class="hero-stats">
-        <div class="stat"><span class="stat-num">1928</span><span class="stat-label" data-i18n="stat.founded">Fondée Ã  Tlemcen</span></div>
-        <div class="stat"><span class="stat-num">90+</span><span class="stat-label" data-i18n="stat.years">Années d'expérience</span></div>
-        <div class="stat"><span class="stat-num">20</span><span class="stat-label" data-i18n="stat.recipes">Recettes iconiques</span></div>
-      </div>
-    </div>
-    <div class="hero-side">
-      <div class="hero-slide-indicators" id="heroIndicators">
-        <button class="indicator active" data-slide="0" aria-label="Orange"><span>01</span></button>
-        <button class="indicator" data-slide="1" aria-label="Citron"><span>02</span></button>
-        <button class="indicator" data-slide="2" aria-label="Pomme Verte"><span>03</span></button>
-        <button class="indicator" data-slide="3" aria-label="Cassis"><span>04</span></button>
-        <button class="indicator" data-slide="4" aria-label="Pomme Rouge"><span>05</span></button>
-        <button class="indicator" data-slide="5" aria-label="Bitter"><span>06</span></button>
-      </div>
-    </div>
-    <a class="scroll-cue" href="#marque" aria-label="Défiler">
-      <span class="scroll-cue-line"></span>
-      <span data-i18n="hero.scroll">Défiler</span>
-    </a>
-  </section>
-
-  <!-- Flavor marquee -->
-  <div class="flavor-marquee" aria-hidden="true">
-    <div class="flavor-marquee-track">
-      <span><i class="dot"></i>Ananas</span><span><i class="dot"></i>Citron</span><span><i class="dot"></i>Fraise</span><span><i class="dot"></i>Orange</span><span><i class="dot"></i>Menthe</span><span><i class="dot"></i>Pomme Verte</span><span><i class="dot"></i>Bitter</span><span><i class="dot"></i>Cassis</span><span><i class="dot"></i>Grenadine</span><span><i class="dot"></i>P?che</span><span><i class="dot"></i>Cerise</span><span><i class="dot"></i>Framboise</span><span><i class="dot"></i>Depuis 1928</span>
-      <span><i class="dot"></i>Ananas</span><span><i class="dot"></i>Citron</span><span><i class="dot"></i>Fraise</span><span><i class="dot"></i>Orange</span><span><i class="dot"></i>Menthe</span><span><i class="dot"></i>Pomme Verte</span><span><i class="dot"></i>Bitter</span><span><i class="dot"></i>Cassis</span><span><i class="dot"></i>Grenadine</span><span><i class="dot"></i>P?che</span><span><i class="dot"></i>Cerise</span><span><i class="dot"></i>Framboise</span><span><i class="dot"></i>Depuis 1928</span>
-    </div>
-  </div>
-  <!-- MARQUE / INTRO -->
-  <section class="section marque" id="marque">
-    <div class="container marque-grid">
-      <div class="marque-visual reveal">
-        <div class="marque-visual-frame">
-          <img src="assets/images/fichier_produit_388.jpg" alt="L'Exquise - Depuis 1928" class="marque-img" />
-          <div class="marque-badge">
-            <span class="marque-badge-top">Depuis</span>
-            <span class="marque-badge-year">1928</span>
-            <span class="marque-badge-bot">Tlemcen</span>
-          </div>
-        </div>
-        <div class="marque-visual-note">
-          <span class="note-line"></span>
-          <p data-i18n="marque.note">Une passion familiale, transmise de génération en génération.</p>
-        </div>
-      </div>
-      <div class="marque-content reveal">
-        <p class="eyebrow"><span class="line"></span><span data-i18n="marque.eyebrow">La marque</span></p>
-        <h2 class="section-title" data-i18n="marque.title">Presque un siècle de <em>passion &amp; de goût.</em></h2>
-        <p class="lead" data-i18n="marque.lead">C'est depuis presque un siècle que l'entreprise familiale l'EXQUISE se passionne sans limites pour les procédés de fabrication des boissons rafraîchissantes, parvenant ainsi à élaborer des produits d'une grande qualité.</p>
-        <p class="body-text" data-i18n="marque.p2">Ayant débuté avec le volet des boissons gazeuses, l'éventail des produits l'EXQUISE n'a cessé de croître et s'est enrichi de nouvelles gammes, comme celle des sirops à titre d'exemple. Chaque boisson est le fruit d'une sélection minutieuse des ingrédients et d'un respect scrupuleux des normes sanitaires.</p>
-        <div class="marque-pillars">
-          <div class="pillar">
-            <span class="pillar-icon">
-              <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 3v18M5 7c2-2 5-2 7 0s5 2 7 0M5 12c2-2 5-2 7 0s5 2 7 0M5 17c2-2 5-2 7 0s5 2 7 0" stroke="currentColor" stroke-width="1.2"/></svg>
-            </span>
-            <div><h4 data-i18n="pillar.1.t">Authentique</h4><p data-i18n="pillar.1.p">Des recettes fidèles à l'esprit originel.</p></div>
-          </div>
-          <div class="pillar">
-            <span class="pillar-icon">
-              <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 3 13.8 8.2 19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3Z" stroke="currentColor" stroke-width="1.2"/><path d="M18.5 14l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8.8-2.2Z" stroke="currentColor" stroke-width="1"/></svg>
-            </span>
-            <div><h4 data-i18n="pillar.2.t">Qualité</h4><p data-i18n="pillar.2.p">Une exigence permanente, de la source à la bouteille.</p></div>
-          </div>
-        </div>
-        <a href="histoire.html" class="link-arrow" data-i18n="marque.cta">Découvrir notre histoire <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M5 12h14m-6-5 5 5-5 5" stroke="currentColor" stroke-width="1.5"/></svg></a>
-      </div>
-    </div>
-  </section>
-  <!-- SPLASH SHOWCASE -->
-  <section class="splash-showcase">
-    <div class="container">
-      <div class="section-head section-head--row reveal">
-        <div>
-          <p class="eyebrow"><span class="line"></span>Expérience visuelle</p>
-          <h2 class="section-title">L'éclat du <em>goût.</em></h2>
-        </div>
-        <p class="section-lead">Chaque saveur L'EXQUISE est une explosion de fraîcheur, de couleur et de plaisir.</p>
-      </div>
-      <div class="splash-grid">
-        <figure class="splash-card splash-card--big reveal" style="transition-delay:.05s"><img src="assets/images/splash-citron.png" alt="Soda Citron L'Exquise splash" loading="lazy"><figcaption><span>Citron</span></figcaption></figure>
-        <figure class="splash-card reveal" style="transition-delay:.1s"><img src="assets/images/splash-orange.png" alt="Soda Orange L'Exquise splash" loading="lazy"><figcaption><span>Orange</span></figcaption></figure>
-        <figure class="splash-card reveal" style="transition-delay:.18s"><img src="assets/images/splash-cassis.png" alt="Soda Cassis L'Exquise splash" loading="lazy"><figcaption><span>Cassis</span></figcaption></figure>
-        <figure class="splash-card reveal" style="transition-delay:.26s"><img src="assets/images/splash-pomme-verte.png" alt="Soda Pomme Verte L'Exquise splash" loading="lazy"><figcaption><span>Pomme Verte</span></figcaption></figure>
-        <figure class="splash-card reveal" style="transition-delay:.34s"><img src="assets/images/splash-pomme-rouge.png" alt="Soda Pomme L'Exquise splash" loading="lazy"><figcaption><span>Pomme</span></figcaption></figure>
-      </div>
-    </div>
-  </section>
-  <!-- PRODUITS -->
-  <section class="section products" id="produits">
-    <div class="container">
-      <div class="section-head section-head--row reveal">
-        <div>
-          <p class="eyebrow"><span class="line"></span><span data-i18n="prod.eyebrow">Nos créations</span></p>
-          <h2 class="section-title" data-i18n="prod.title">Des saveurs qui <em>marquent les esprits.</em></h2>
-        </div>
-        <p class="section-lead" data-i18n="prod.lead">Des boissons gazeuses iconiques aux sirops authentiques, chaque recette L'EXQUISE est une invitation au plaisir.</p>
-      </div>
-
-      <div class="product-tabs reveal" role="tablist" aria-label="Catégories de produits">
-        <button class="tab-btn active" data-tab="sodas" role="tab" aria-selected="true">Sodas</button>
-        <button class="tab-btn" data-tab="sirops" role="tab" aria-selected="false">Sirops</button>
-      </div>
-
-      <div class="product-grid" id="productGrid">
-        <!-- SODAS -->
-        <article class="product-card reveal" data-cat="sodas" style="--accent:#F2A93B;">
-          <div class="product-card-media">
-            <div class="product-card-bg"></div><div class="shine"></div>
-            <div class="product-fizz" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div><div class="product-hover"><span>Découvrir</span></div>
-            <img src="assets/produits/fichier_produit_389.jpg" alt="Soda Ananas L'Exquise" class="product-img" loading="lazy" />
-            <div class="product-card-tag">Soda</div>
-          </div>
-          <div class="product-card-body">
-            <p class="product-flavor">Tropical &amp; fruité</p>
-            <h3 class="product-name">Ananas</h3>
-            <p class="product-desc">Exotique, fruitée et intense — une invitation au voyage.</p>
-            <span class="product-formats">PET 33cl &bull; 1L &bull; 2L</span>
-          </div>
-        </article>
-        <article class="product-card reveal" data-cat="sodas" style="--accent:#E86A7A;">
-          <div class="product-card-media">
-            <div class="product-card-bg"></div><div class="shine"></div>
-            <div class="product-fizz" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div><div class="product-hover"><span>Découvrir</span></div>
-            <img src="assets/produits/fichier_produit_259.jpg" alt="Soda Fraise L'Exquise" class="product-img" loading="lazy" />
-            <div class="product-card-tag">Soda</div>
-          </div>
-          <div class="product-card-body">
-            <p class="product-flavor">Fruits rouges</p>
-            <h3 class="product-name">Fraise</h3>
-            <p class="product-desc">La douceur des fruits rouges, le bonheur du printemps.</p>
-            <span class="product-formats">PET 33cl &bull; 1L &bull; 2L</span>
-          </div>
-        </article>
-        <article class="product-card reveal" data-cat="sodas" style="--accent:#F5C84C;">
-          <div class="product-card-media">
-            <div class="product-card-bg"></div><div class="shine"></div>
-            <div class="product-fizz" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div><div class="product-hover"><span>Découvrir</span></div>
-            <img src="assets/produits/fichier_produit_277.jpg" alt="Soda Citron L'Exquise" class="product-img" loading="lazy" />
-            <div class="product-card-tag">Soda</div>
-          </div>
-          <div class="product-card-body">
-            <p class="product-flavor">Agrumes &amp; fraîcheur</p>
-            <h3 class="product-name">Citron</h3>
-            <p class="product-desc">Pétillante et intense, l'essence du rafraîchissement.</p>
-            <span class="product-formats">PET 33cl &bull; 1L &bull; 2L</span>
-          </div>
-        </article>
-        <article class="product-card reveal" data-cat="sodas" style="--accent:#F28C28;">
-          <div class="product-card-media">
-            <div class="product-card-bg"></div><div class="shine"></div>
-            <div class="product-fizz" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div><div class="product-hover"><span>Découvrir</span></div>
-            <img src="assets/produits/fichier_produit_274.jpg" alt="Soda Orange L'Exquise" class="product-img" loading="lazy" />
-            <div class="product-card-tag">Soda</div>
-          </div>
-          <div class="product-card-body">
-            <p class="product-flavor">Méditerranéen</p>
-            <h3 class="product-name">Orange</h3>
-            <p class="product-desc">Classique et indémodable, le goût de notre enfance.</p>
-            <span class="product-formats">PET 33cl &bull; 1L &bull; 2L</span>
-          </div>
-        </article>
-        <article class="product-card reveal" data-cat="sodas" style="--accent:#7BC67B;">
-          <div class="product-card-media">
-            <div class="product-card-bg"></div><div class="shine"></div>
-            <div class="product-fizz" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div><div class="product-hover"><span>Découvrir</span></div>
-            <img src="assets/produits/fichier_produit_283.jpg" alt="Soda Pomme Verte L'Exquise" class="product-img" loading="lazy" />
-            <div class="product-card-tag">Soda</div>
-          </div>
-          <div class="product-card-body">
-            <p class="product-flavor">Vif &amp; fruité</p>
-            <h3 class="product-name">Pomme Verte</h3>
-            <p class="product-desc">Léger et goûteux, un juste équilibre de fraîcheur.</p>
-            <span class="product-formats">PET 33cl &bull; 1L &bull; 2L</span>
-          </div>
-        </article>
-        <article class="product-card reveal" data-cat="sodas" style="--accent:#C9A46A;">
-          <div class="product-card-media">
-            <div class="product-card-bg"></div><div class="shine"></div>
-            <div class="product-fizz" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div><div class="product-hover"><span>Découvrir</span></div>
-            <img src="assets/produits/fichier_produit_280.jpg" alt="Soda Nature L'Exquise" class="product-img" loading="lazy" />
-            <div class="product-card-tag">Soda</div>
-          </div>
-          <div class="product-card-body">
-            <p class="product-flavor">L'original</p>
-            <h3 class="product-name">Nature</h3>
-            <p class="product-desc">Artisanal, à base d'extrait naturel de citron. Un classique.</p>
-            <span class="product-formats">PET 33cl &bull; 1L &bull; 2L</span>
-          </div>
-        </article>
-
-        <!-- SIROPS -->
-        <article class="product-card reveal" data-cat="sirops" style="--accent:#D64545; display:none;">
-          <div class="product-card-media">
-            <div class="product-card-bg"></div><div class="shine"></div>
-            <div class="product-fizz" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div><div class="product-hover"><span>Découvrir</span></div>
-            <img src="assets/produits/fichier_produit_335.jpg" alt="Sirop Fraise L'Exquise" class="product-img" loading="lazy" />
-            <div class="product-card-tag">Sirop</div>
-          </div>
-          <div class="product-card-body">
-            <p class="product-flavor">Fruits rouges</p>
-            <h3 class="product-name">Fraise</h3>
-            <p class="product-desc">La douceur des fruits rouges, finement préparée.</p>
-            <span class="product-formats">Verre 1L &bull; Plastique 0,9L</span>
-          </div>
-        </article>
-        <article class="product-card reveal" data-cat="sirops" style="--accent:#F2C14E; display:none;">
-          <div class="product-card-media">
-            <div class="product-card-bg"></div><div class="shine"></div>
-            <div class="product-fizz" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div><div class="product-hover"><span>Découvrir</span></div>
-            <img src="assets/produits/fichier_produit_333.jpg" alt="Sirop Citron L'Exquise" class="product-img" loading="lazy" />
-            <div class="product-card-tag">Sirop</div>
-          </div>
-          <div class="product-card-body">
-            <p class="product-flavor">Agrumes</p>
-            <h3 class="product-name">Citron</h3>
-            <p class="product-desc">La citronnade idéale pour les longues journées d'été.</p>
-            <span class="product-formats">Verre 1L &bull; Plastique 0,9L</span>
-          </div>
-        </article>
-        <article class="product-card reveal" data-cat="sirops" style="--accent:#7CB86A; display:none;">
-          <div class="product-card-media">
-            <div class="product-card-bg"></div><div class="shine"></div>
-            <div class="product-fizz" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div><div class="product-hover"><span>Découvrir</span></div>
-            <img src="assets/produits/fichier_produit_338.jpg" alt="Sirop Menthe L'Exquise" class="product-img" loading="lazy" />
-            <div class="product-card-tag">Sirop</div>
-          </div>
-          <div class="product-card-body">
-            <p class="product-flavor">Fraîcheur intense</p>
-            <h3 class="product-name">Menthe</h3>
-            <p class="product-desc">Macéré depuis la menthe fraîche, un classique rafraîchissant.</p>
-            <span class="product-formats">Verre 1L &bull; Plastique 0,9L</span>
-          </div>
-        </article>
-        <article class="product-card reveal" data-cat="sirops" style="--accent:#C23B4A; display:none;">
-          <div class="product-card-media">
-            <div class="product-card-bg"></div><div class="shine"></div>
-            <div class="product-fizz" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div><div class="product-hover"><span>Découvrir</span></div>
-            <img src="assets/produits/fichier_produit_336.jpg" alt="Sirop Grenadine L'Exquise" class="product-img" loading="lazy" />
-            <div class="product-card-tag">Sirop</div>
-          </div>
-          <div class="product-card-body">
-            <p class="product-flavor">Gourmand &amp; fruité</p>
-            <h3 class="product-name">Grenadine</h3>
-            <p class="product-desc">Un sirop d'une rare finesse, apprécié des connaisseurs.</p>
-            <span class="product-formats">Verre 1L &bull; Plastique 0,9L</span>
-          </div>
-        </article>
-        <article class="product-card reveal" data-cat="sirops" style="--accent:#F59A52; display:none;">
-          <div class="product-card-media">
-            <div class="product-card-bg"></div><div class="shine"></div>
-            <div class="product-fizz" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div><div class="product-hover"><span>Découvrir</span></div>
-            <img src="assets/produits/fichier_produit_342.jpg" alt="Sirop Pêche L'Exquise" class="product-img" loading="lazy" />
-            <div class="product-card-tag">Sirop</div>
-          </div>
-          <div class="product-card-body">
-            <p class="product-flavor">Velouté &amp; solaire</p>
-            <h3 class="product-name">Pêche</h3>
-            <p class="product-desc">La saveur ensoleillée de l'été, douce et délicieuse.</p>
-            <span class="product-formats">Verre 1L &bull; Plastique 0,9L</span>
-          </div>
-        </article>
-        <article class="product-card reveal" data-cat="sirops" style="--accent:#7A4AA0; display:none;">
-          <div class="product-card-media">
-            <div class="product-card-bg"></div><div class="shine"></div>
-            <div class="product-fizz" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div><div class="product-hover"><span>Découvrir</span></div>
-            <img src="assets/produits/fichier_produit_331.jpg" alt="Sirop Cassis L'Exquise" class="product-img" loading="lazy" />
-            <div class="product-card-tag">Sirop</div>
-          </div>
-          <div class="product-card-body">
-            <p class="product-flavor">Intense &amp; fruité</p>
-            <h3 class="product-name">Cassis</h3>
-            <p class="product-desc">Des baies méticuleusement sélectionnées, un arôme unique.</p>
-            <span class="product-formats">Verre 1L &bull; Plastique 0,9L</span>
-          </div>
-        </article>
-      </div>
-
-      <div class="section-cta reveal">
-        <a href="produits.html" class="btn btn-primary">Voir tous les produits</a>
-        <p class="section-cta-note">9 sodas &bull; 11 sirops &bull; L'authenticité L'EXQUISE</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- SIGNATURE / CITATION IMMERSIVE -->
-  <section class="signature-banner">
-    <div class="signature-banner-media" aria-hidden="true">
-      <img src="assets/images/fichier_produit_386.jpg" alt="" />
-      <div class="signature-banner-overlay"></div>
-    </div>
-    <div class="container signature-banner-inner reveal">
-      <p class="eyebrow eyebrow--light"><span class="line"></span>La promesse L'EXQUISE</p>
-      <h2 class="signature-quote">« Authentique, naturelle,<br><em>pétillante de vie.</em> »</h2>
-      <p class="signature-sub">De la source à la bouteille, chaque gorgée perpétue un savoir-faire né à Tlemcen en 1928.</p>
-    </div>
-  </section>
-
-  <!-- SAVOIR-FAIRE / QUALITÉ -->
-  <section class="section craft" id="savoir-faire">
-    <div class="container craft-grid">
-      <div class="craft-content reveal">
-        <p class="eyebrow"><span class="line"></span>Notre savoir-faire</p>
-        <h2 class="section-title">La qualité comme <em>héritage.</em></h2>
-        <p class="lead">Depuis plusieurs générations, l'EXQUISE cultive sa notoriété et adapte ses procédés de fabrication aux dernières technologies, tout en respectant mère Nature.</p>
-        <div class="craft-points">
-          <div class="craft-point">
-            <span class="craft-point-num">01</span>
-            <div>
-              <h4>Une eau d'exception</h4>
-              <p>Puisée directement dans une nappe phréatique à 260m de profondeur, indemne de toute pollution, puis traitée avec un suivi sanitaire permanent.</p>
-            </div>
-          </div>
-          <div class="craft-point">
-            <span class="craft-point-num">02</span>
-            <div>
-              <h4>Monitoring du process</h4>
-              <p>Un contrôle continu de la production, de l'approvisionnement en matières premières jusqu'à la commercialisation des produits finis.</p>
-            </div>
-          </div>
-          <div class="craft-point">
-            <span class="craft-point-num">03</span>
-            <div>
-              <h4>Engagement qualité</h4>
-              <p>L'EXQUISE s'est engagée dans la démarche HACCP, un système de gestion conçu pour garantir la sécurité alimentaire et la qualité de l'eau.</p>
-            </div>
-          </div>
-        </div>
-        <div class="craft-cert">
-          <img src="assets/images/haccp-logo.png" alt="HACCP" class="craft-cert-logo" />
-          <p>Démarche HACCP — sécurité alimentaire &amp; contrôle de la qualité de l'eau.</p>
-        </div>
-      </div>
-      <div class="craft-visual reveal">
-        <div class="craft-photo craft-photo--a">
-          <img src="assets/images/brochure-1.jpg" alt="Savoir-faire L'Exquise" />
-        </div>
-        <div class="craft-photo craft-photo--b">
-          <img src="assets/images/brochure-2.jpg" alt="Production L'Exquise" />
-        </div>
-        <div class="craft-photo craft-photo--c">
-          <img src="assets/images/portfolio-detail-img-3.png" alt="L'Exquise qualité" />
-        </div>
-        <div class="craft-stamp" aria-hidden="true">
-          <span>Qualité</span>
-          <strong>1928</strong>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ACTUALITÉS -->
-  <section class="section news" id="actualites">
-    <div class="container">
-      <div class="section-head section-head--row reveal">
-        <div>
-          <p class="eyebrow"><span class="line"></span>Actualités</p>
-          <h2 class="section-title">La vie de <em>la marque.</em></h2>
-        </div>
-        <p class="section-lead">Nouveautés, événements et moments forts qui font battre le cœur d'L'EXQUISE.</p>
-      </div>
-      <div class="news-grid">
-        <article class="news-card reveal">
-          <div class="news-card-media">
-            <img src="assets/images/fichier_produit_355.jpg" alt="Bonne année 2023" loading="lazy" />
-          </div>
-          <div class="news-card-body">
-            <p class="news-date">01 Janvier 2023</p>
-            <h3 class="news-title">Bonne année 2023</h3>
-            <p class="news-excerpt">A l'occasion de la nouvelle année, nous vous présentons nos meilleurs vœux de bonheur, santé et réussite.</p>
-          </div>
-        </article>
-        <article class="news-card reveal">
-          <div class="news-card-media">
-            <img src="assets/images/fichier_produit_17.jpg" alt="Lancement du nouveau site" loading="lazy" />
-          </div>
-          <div class="news-card-body">
-            <p class="news-date">02 Décembre 2018</p>
-            <h3 class="news-title">Lancement du nouveau site</h3>
-            <p class="news-excerpt">L'entreprise L'EXQUISE vous accueille sur sa nouvelle plate-forme web, à l'occasion de la célébration des 90 ans de son existence.</p>
-          </div>
-        </article>
-        <article class="news-card reveal">
-          <div class="news-card-media">
-            <img src="assets/images/fichier_produit_15.jpg" alt="Salon Djazagro 2017" loading="lazy" />
-          </div>
-          <div class="news-card-body">
-            <p class="news-date">09 Avril 2017</p>
-            <h3 class="news-title">Participation au salon "Djazagro 2017"</h3>
-            <p class="news-excerpt">L'entreprise l'EXQUISE a exposé son éventail de produits et ses dernières innovations au salon Djazagro.</p>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- CONTACT CTA / PARTENAIRE -->
-  <section class="section partner-cta" id="partenaires">
-    <div class="container partner-cta-grid">
-      <div class="partner-cta-content reveal">
-        <p class="eyebrow"><span class="line"></span>Distributeurs &amp; partenaires</p>
-        <h2 class="section-title">Grandissons <em>ensemble.</em></h2>
-        <p class="lead">Vous êtes distributeur, revendeur ou professionnel ? Rejoignez le réseau L'EXQUISE et partagez une marque authentique, aimée depuis 1928.</p>
-        <div class="partner-points">
-          <span class="partner-point">Une marque patrimoniale</span>
-          <span class="partner-point">Des produits de qualité</span>
-          <span class="partner-point">Un savoir-faire algérien</span>
-        </div>
-        <a href="contact.html" class="btn btn-primary">Devenir partenaire</a>
-      </div>
-      <div class="partner-cta-visual reveal">
-        <div class="partner-card">
-          <img src="assets/images/fichier_produit_384.jpg" alt="Boissons L'Exquise" />
-          <div class="partner-card-overlay">
-            <div class="partner-card-inner">
-              <img src="assets/images/logo-white2.png" alt="L'Exquise" class="partner-card-logo" />
-              <p>Tlemcen, Algérie</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FOOTER -->
-  <footer class="site-footer" id="footer">
-    <div class="container footer-grid">
-      <div class="footer-brand">
-        <img src="assets/images/logo-white2.png" alt="L'Exquise 1928" class="footer-logo" />
-        <p class="footer-tag">Authentique, naturelle, pétillante.<br>Une marque de Tlemcen depuis 1928.</p>
-        <div class="footer-socials">
-          <a href="https://www.facebook.com/Lexquise-426333004399846/" target="_blank" rel="noopener" aria-label="Facebook" class="social-link">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5.02 3.66 9.18 8.44 9.94v-7.03H7.9v-2.91h2.54V9.85c0-2.52 1.49-3.92 3.78-3.92 1.1 0 2.24.2 2.24.2v2.47H15.2c-1.24 0-1.63.78-1.63 1.58v1.88h2.78l-.44 2.91h-2.34V20A10 10 0 0 0 22 12.06Z"/></svg>
-          </a>
-          <a href="https://twitter.com/exquise1928" target="_blank" rel="noopener" aria-label="X / Twitter" class="social-link">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-          </a>
-        </div>
-      </div>
-      <div class="footer-col">
-        <h4 class="footer-title">Navigation</h4>
-        <ul class="footer-links">
-          <li><a href="index.html">Accueil</a></li>
-          <li><a href="histoire.html">Notre Histoire</a></li>
-          <li><a href="produits.html">Nos Produits</a></li>
-          <li><a href="index.html#savoir-faire">Savoir-faire</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4 class="footer-title">Produits</h4>
-        <ul class="footer-links">
-          <li><a href="produits.html#sodas">Sodas</a></li>
-          <li><a href="produits.html#sirops">Sirops</a></li>
-          <li><a href="contact.html">Devenir partenaire</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4 class="footer-title">Contact</h4>
-        <ul class="footer-contact">
-          <li><span class="fc-label">Adresse</span><span>Desserte n°05 – BP N°959, Zone Industrielle de Chetouane, 13000, Tlemcen – Algérie</span></li>
-          <li><span class="fc-label">Téléphone</span><a href="tel:+21343276521">+213 (0)43 27 65 21 / 22 / 23 / 24</a></li>
-          <li><span class="fc-label">Email</span><a href="mailto:contact@exquise1928.com">contact@exquise1928.com</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="container footer-bottom">
-      <p>© 2026 L'EXQUISE 1928. Tous droits réservés.</p>
-      <p class="footer-made">Fièrement fabriqué à Tlemcen, Algérie.</p>
-    </div>
-  </footer>
-<script src="app.js"></script>
-</body>
-</html>
+<!DOCTYPE html>
+
+<html lang="fr">
+
+<head>
+
+  <meta charset="UTF-8" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <meta name="description" content="L'EXQUISE 1928 — Boissons et sirops authentiques depuis 1928 à Tlemcen, Algérie. Une marque centenaire, un savoir-faire transmis de génération en génération." />
+
+  <title>L'EXQUISE 1928 — Authentique depuis 1928</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+
+</head>
+
+<body>
+
+  <!-- INTRO / LOADER -->
+
+  <div id="intro" class="intro" aria-label="Introduction L'Exquise 1928">
+
+    <div class="intro-bg">
+
+      <span class="intro-bubble" style="--x:10%;--d:0s;--s:18px"></span>
+
+      <span class="intro-bubble" style="--x:22%;--d:1.2s;--s:10px"></span>
+
+      <span class="intro-bubble" style="--x:35%;--d:.4s;--s:26px"></span>
+
+      <span class="intro-bubble" style="--x:48%;--d:1.8s;--s:14px"></span>
+
+      <span class="intro-bubble" style="--x:62%;--d:.8s;--s:22px"></span>
+
+      <span class="intro-bubble" style="--x:75%;--d:1.5s;--s:12px"></span>
+
+      <span class="intro-bubble" style="--x:88%;--d:.2s;--s:20px"></span>
+
+      <span class="intro-bubble" style="--x:15%;--d:2.1s;--s:8px"></span>
+
+      <span class="intro-bubble" style="--x:55%;--d:2.4s;--s:9px"></span>
+
+      <span class="intro-bubble" style="--x:82%;--d:2s;--s:16px"></span>
+
+    </div>
+
+    <div class="intro-inner">
+
+      <p class="intro-eyebrow">Tlemcen &bull; Algérie</p>
+
+      <div class="intro-logo-wrap">
+
+        <div class="intro-glow"></div>
+
+        <img src="assets/images/logo-white2.png" alt="L'Exquise 1928" class="intro-logo" />
+
+      </div>
+
+      <div class="intro-line"><span></span></div>
+
+      <p class="intro-tag">L'authenticité depuis <span class="intro-year">1928</span></p>
+
+    </div>
+
+  </div>
+
+
+
+  <!-- HEADER -->
+
+  <header class="site-header" id="site-header">
+
+    <a class="brand" href="index.html" aria-label="Accueil L'Exquise">
+
+      <img src="assets/images/logo-white2.png" alt="L'Exquise 1928" class="brand-logo" />
+
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mainNav">
+
+      <span></span><span></span>
+
+    </button>
+
+    <nav class="main-nav" id="mainNav">
+
+      <a href="index.html" class="nav-link active" data-i18n="nav.home">Accueil</a>
+
+      <a href="histoire.html" class="nav-link" data-i18n="nav.story">Notre Histoire</a>
+
+      <a href="produits.html" class="nav-link" data-i18n="nav.products">Nos Produits</a>
+
+      <a href="index.html#savoir-faire" class="nav-link" data-i18n="nav.craft">Savoir-faire</a>
+
+      <a href="index.html#actualites" class="nav-link" data-i18n="nav.news">Actualités</a>
+
+      <a href="contact.html" class="nav-link nav-link--cta" data-i18n="nav.contact">Contact</a>
+
+      <a class="wa-header" href="https://wa.me/21343276521" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 32 32" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M16.02 5.32c-5.87 0-10.64 4.77-10.64 10.64 0 1.87.49 3.7 1.43 5.31L5.29 26.7l5.58-1.47a10.6 10.6 0 0 0 5.14 1.31h.01c5.86 0 10.63-4.77 10.63-10.64 0-2.84-1.1-5.52-3.11-7.53a10.56 10.56 0 0 0-7.52-3.05Zm0 19.43h-.01a8.83 8.83 0 0 1-4.5-1.23l-.32-.19-3.31.87.88-3.23-.21-.33a8.82 8.82 0 0 1-1.36-4.68c0-4.87 3.97-8.84 8.85-8.84 2.36 0 4.58.92 6.25 2.6a8.78 8.78 0 0 1 2.59 6.25c0 4.87-3.97 8.84-8.84 8.84Zm4.85-6.62c-.27-.13-1.58-.78-1.83-.87-.25-.09-.43-.13-.61.13-.18.27-.7.87-.86 1.05-.16.18-.32.2-.59.07-.27-.13-1.13-.42-2.15-1.33-.79-.71-1.33-1.58-1.48-1.85-.16-.27-.02-.41.12-.55.12-.12.27-.32.4-.47.13-.16.18-.27.27-.45.09-.18.04-.34-.02-.47-.07-.13-.61-1.47-.84-2.01-.22-.53-.44-.46-.61-.47h-.52c-.18 0-.47.07-.72.34-.25.27-.95.93-.95 2.27 0 1.34.97 2.63 1.11 2.81.13.18 1.91 2.92 4.63 4.09.65.28 1.16.45 1.55.57.65.21 1.24.18 1.71.11.52-.08 1.58-.65 1.81-1.27.22-.63.22-1.16.16-1.27-.07-.11-.25-.18-.52-.31Z"/></svg></a>
+
+    </nav>
+
+    <div class="lang-switch" aria-label="Langue">
+
+      <button class="lang-btn active" data-lang="fr">FR</button>
+
+      <button class="lang-btn" data-lang="ar">AR</button>
+
+      <button class="lang-btn" data-lang="en">EN</button>
+
+    </div>
+
+  </header>
+
+
+
+  <!-- HERO -->
+
+  <section class="hero hero-v2" id="hero">
+
+    <div class="hero-media">
+
+      <div class="hero-slide active" data-flavor="orange" data-label="Soda Orange — L'éclat méditerranéen, intense et rafraîchissant." style="--bg1:#6A2200;--bg2:#D96A00;--bg3:#FFBE5A;--glow:#FF9A2A;--accent:#FFC06A;">
+
+        <div class="hero-scene">
+
+          <div class="scene-gradient"></div>
+
+          <div class="scene-noise"></div>
+
+          <div class="scene-glow scene-glow--a"></div>
+
+          <div class="scene-glow scene-glow--b"></div>
+
+          <div class="scene-rings"><span></span><span></span><span></span></div>
+
+          <div class="scene-fruits" aria-hidden="true">
+
+            <span class="fruit fruit--a" style="--fx:10%;--fy:18%;--fs:130px;--fc:var(--glow)"></span>
+
+            <span class="fruit fruit--b" style="--fx:76%;--fy:14%;--fs:100px;--fc:var(--accent)"></span>
+
+            <span class="fruit fruit--c" style="--fx:70%;--fy:70%;--fs:150px;--fc:var(--glow)"></span>
+
+            <span class="fruit fruit--d" style="--fx:18%;--fy:74%;--fs:80px;--fc:var(--accent)"></span>
+
+          </div>
+
+          <div class="hero-visual-stage">
+
+            <div class="splash-visual">
+
+              <div class="splash-visual-glow"></div>
+
+              <img src="assets/images/splash-orange.png" alt="Soda Orange L'Exquise" class="splash-visual-img" />
+
+            </div>
+
+            <div class="hero-bottle-wrap">
+
+            <div class="bottle-glow"></div>
+
+            <img src="assets/images/bottle-orange.png" alt="Soda Orange L'Exquise" class="hero-bottle" />
+
+            <div class="bottle-shadow"></div>
+
+          </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <div class="hero-slide" data-flavor="citron" data-label="Soda Citron — Une fraîcheur pétillante, vive et naturelle." style="--bg1:#1C3A10;--bg2:#7A9A18;--bg3:#EBDD4A;--glow:#DCEB52;--accent:#F3EC78;">
+
+        <div class="hero-scene">
+
+          <div class="scene-gradient"></div>
+
+          <div class="scene-noise"></div>
+
+          <div class="scene-glow scene-glow--a"></div>
+
+          <div class="scene-glow scene-glow--b"></div>
+
+          <div class="scene-rings"><span></span><span></span><span></span></div>
+
+          <div class="scene-fruits" aria-hidden="true">
+
+            <span class="fruit fruit--a" style="--fx:10%;--fy:18%;--fs:130px;--fc:var(--glow)"></span>
+
+            <span class="fruit fruit--b" style="--fx:76%;--fy:14%;--fs:100px;--fc:var(--accent)"></span>
+
+            <span class="fruit fruit--c" style="--fx:70%;--fy:70%;--fs:150px;--fc:var(--glow)"></span>
+
+            <span class="fruit fruit--d" style="--fx:18%;--fy:74%;--fs:80px;--fc:var(--accent)"></span>
+
+          </div>
+
+          <div class="hero-visual-stage">
+
+            <div class="splash-visual">
+
+              <div class="splash-visual-glow"></div>
+
+              <img src="assets/images/splash-citron.png" alt="Soda Citron L'Exquise" class="splash-visual-img" />
+
+            </div>
+
+            <div class="hero-bottle-wrap">
+
+            <div class="bottle-glow"></div>
+
+            <img src="assets/images/bottle-citron.png" alt="Soda Citron L'Exquise" class="hero-bottle" />
+
+            <div class="bottle-shadow"></div>
+
+          </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <div class="hero-slide" data-flavor="pomme-verte" data-label="Soda Pomme Verte — Le croquant fruité, léger et désaltérant." style="--bg1:#0E2A16;--bg2:#2F7D3D;--bg3:#A2DD62;--glow:#8FE86A;--accent:#C2F28A;">
+
+        <div class="hero-scene">
+
+          <div class="scene-gradient"></div>
+
+          <div class="scene-noise"></div>
+
+          <div class="scene-glow scene-glow--a"></div>
+
+          <div class="scene-glow scene-glow--b"></div>
+
+          <div class="scene-rings"><span></span><span></span><span></span></div>
+
+          <div class="scene-fruits" aria-hidden="true">
+
+            <span class="fruit fruit--a" style="--fx:10%;--fy:18%;--fs:130px;--fc:var(--glow)"></span>
+
+            <span class="fruit fruit--b" style="--fx:76%;--fy:14%;--fs:100px;--fc:var(--accent)"></span>
+
+            <span class="fruit fruit--c" style="--fx:70%;--fy:70%;--fs:150px;--fc:var(--glow)"></span>
+
+            <span class="fruit fruit--d" style="--fx:18%;--fy:74%;--fs:80px;--fc:var(--accent)"></span>
+
+          </div>
+
+          <div class="hero-visual-stage">
+
+            <div class="splash-visual">
+
+              <div class="splash-visual-glow"></div>
+
+              <img src="assets/images/splash-pomme-verte.png" alt="Soda Pomme Verte L'Exquise" class="splash-visual-img" />
+
+            </div>
+
+            <div class="hero-bottle-wrap">
+
+            <div class="bottle-glow"></div>
+
+            <img src="assets/images/bottle-pomme-verte.png" alt="Soda Pomme Verte L'Exquise" class="hero-bottle" />
+
+            <div class="bottle-shadow"></div>
+
+          </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <div class="hero-slide" data-flavor="cassis" data-label="Soda Cassis — L'intensité fruitée, profonde et gourmande." style="--bg1:#180A22;--bg2:#5A1E6A;--bg3:#C86ADE;--glow:#D07AE8;--accent:#E8A8F2;">
+
+        <div class="hero-scene">
+
+          <div class="scene-gradient"></div>
+
+          <div class="scene-noise"></div>
+
+          <div class="scene-glow scene-glow--a"></div>
+
+          <div class="scene-glow scene-glow--b"></div>
+
+          <div class="scene-rings"><span></span><span></span><span></span></div>
+
+          <div class="scene-fruits" aria-hidden="true">
+
+            <span class="fruit fruit--a" style="--fx:10%;--fy:18%;--fs:130px;--fc:var(--glow)"></span>
+
+            <span class="fruit fruit--b" style="--fx:76%;--fy:14%;--fs:100px;--fc:var(--accent)"></span>
+
+            <span class="fruit fruit--c" style="--fx:70%;--fy:70%;--fs:150px;--fc:var(--glow)"></span>
+
+            <span class="fruit fruit--d" style="--fx:18%;--fy:74%;--fs:80px;--fc:var(--accent)"></span>
+
+          </div>
+
+          <div class="hero-visual-stage">
+
+            <div class="splash-visual">
+
+              <div class="splash-visual-glow"></div>
+
+              <img src="assets/images/splash-cassis.png" alt="Soda Cassis L'Exquise" class="splash-visual-img" />
+
+            </div>
+
+            <div class="hero-bottle-wrap">
+
+            <div class="bottle-glow"></div>
+
+            <img src="assets/images/bottle-cassis.png" alt="Soda Cassis L'Exquise" class="hero-bottle" />
+
+            <div class="bottle-shadow"></div>
+
+          </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <div class="hero-slide" data-flavor="pomme-rouge" data-label="Soda Pomme Rouge — La douceur fruitée, généreuse et rafraîchissante." style="--bg1:#2A090A;--bg2:#A42422;--bg3:#F07A66;--glow:#FF7A6A;--accent:#FFAA98;">
+
+        <div class="hero-scene">
+
+          <div class="scene-gradient"></div>
+
+          <div class="scene-noise"></div>
+
+          <div class="scene-glow scene-glow--a"></div>
+
+          <div class="scene-glow scene-glow--b"></div>
+
+          <div class="scene-rings"><span></span><span></span><span></span></div>
+
+          <div class="scene-fruits" aria-hidden="true">
+
+            <span class="fruit fruit--a" style="--fx:10%;--fy:18%;--fs:130px;--fc:var(--glow)"></span>
+
+            <span class="fruit fruit--b" style="--fx:76%;--fy:14%;--fs:100px;--fc:var(--accent)"></span>
+
+            <span class="fruit fruit--c" style="--fx:70%;--fy:70%;--fs:150px;--fc:var(--glow)"></span>
+
+            <span class="fruit fruit--d" style="--fx:18%;--fy:74%;--fs:80px;--fc:var(--accent)"></span>
+
+          </div>
+
+          <div class="hero-visual-stage">
+
+            <div class="splash-visual">
+
+              <div class="splash-visual-glow"></div>
+
+              <img src="assets/images/splash-pomme-rouge.png" alt="Soda Pomme Rouge L'Exquise" class="splash-visual-img" />
+
+            </div>
+
+            <div class="hero-bottle-wrap">
+
+            <div class="bottle-glow"></div>
+
+            <img src="assets/images/bottle-pomme-rouge.png" alt="Soda Pomme Rouge L'Exquise" class="hero-bottle" />
+
+            <div class="bottle-shadow"></div>
+
+          </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <div class="hero-slide" data-flavor="bitter" data-label="Soda Bitter — Le caractère affirmé, entre amertume et élégance." style="--bg1:#1A090A;--bg2:#6A1118;--bg3:#D4A24A;--glow:#E8B85A;--accent:#F2D07A;">
+
+        <div class="hero-scene">
+
+          <div class="scene-gradient"></div>
+
+          <div class="scene-noise"></div>
+
+          <div class="scene-glow scene-glow--a"></div>
+
+          <div class="scene-glow scene-glow--b"></div>
+
+          <div class="scene-rings"><span></span><span></span><span></span></div>
+
+          <div class="scene-fruits" aria-hidden="true">
+
+            <span class="fruit fruit--a" style="--fx:10%;--fy:18%;--fs:130px;--fc:var(--glow)"></span>
+
+            <span class="fruit fruit--b" style="--fx:76%;--fy:14%;--fs:100px;--fc:var(--accent)"></span>
+
+            <span class="fruit fruit--c" style="--fx:70%;--fy:70%;--fs:150px;--fc:var(--glow)"></span>
+
+            <span class="fruit fruit--d" style="--fx:18%;--fy:74%;--fs:80px;--fc:var(--accent)"></span>
+
+          </div>
+
+          <div class="hero-visual-stage">
+
+            <div class="splash-visual">
+
+              <div class="splash-visual-glow"></div>
+
+              <img src="assets/images/splash-bitter.png" alt="Soda Bitter L'Exquise" class="splash-visual-img" />
+
+            </div>
+
+            <div class="hero-bottle-wrap">
+
+            <div class="bottle-glow"></div>
+
+            <img src="assets/images/bottle-bitter.png" alt="Soda Bitter L'Exquise" class="hero-bottle" />
+
+            <div class="bottle-shadow"></div>
+
+          </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <canvas class="hero-bubbles" id="heroBubbles" aria-hidden="true"></canvas>
+
+      <div class="hero-flash" id="heroFlash" aria-hidden="true">
+
+        <div class="flash-bolt"></div>
+
+        <div class="flash-streaks"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+
+        <div class="flash-glow"></div>
+
+        <div class="flash-particles"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+
+      </div>
+
+    </div>
+
+
+
+    <div class="hero-content container">
+
+      <p class="eyebrow hero-eyebrow" data-i18n="hero.eyebrow"><span class="line"></span>Depuis 1928 &bull; Tlemcen</p>
+
+      <h1 class="hero-title">
+
+        <span class="hero-title-top" data-i18n="hero.title1">L'art de la</span>
+
+        <span class="hero-title-main" data-i18n="hero.title2">soif <em>authentique.</em></span>
+
+      </h1>
+
+      <p class="hero-sub" id="heroSub" data-i18n="hero.sub">Soda Orange — L'éclat méditerranéen, intense et rafraîchissant.</p>
+
+      <div class="hero-actions">
+
+        <a href="produits.html" class="btn btn-primary" data-i18n="hero.cta1">Découvrir nos boissons</a>
+
+        <a href="histoire.html" class="btn btn-ghost" data-i18n="hero.cta2">
+
+          <span class="btn-ghost-icon" aria-hidden="true">
+
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M5 12h14m-6-5 5 5-5 5" stroke="currentColor" stroke-width="1.5"/></svg>
+
+          </span>
+
+          Notre histoire
+
+        </a>
+
+      </div>
+
+      <div class="hero-stats">
+
+        <div class="stat"><span class="stat-num">1928</span><span class="stat-label" data-i18n="stat.founded">Fondée Ã  Tlemcen</span></div>
+
+        <div class="stat"><span class="stat-num">90+</span><span class="stat-label" data-i18n="stat.years">Années d'expérience</span></div>
+
+        <div class="stat"><span class="stat-num">20</span><span class="stat-label" data-i18n="stat.recipes">Recettes iconiques</span></div>
+
+      </div>
+
+    </div>
+
+    <div class="hero-side">
+
+      <div class="hero-slide-indicators" id="heroIndicators">
+
+        <button class="indicator active" data-slide="0" aria-label="Orange"><span>01</span></button>
+
+        <button class="indicator" data-slide="1" aria-label="Citron"><span>02</span></button>
+
+        <button class="indicator" data-slide="2" aria-label="Pomme Verte"><span>03</span></button>
+
+        <button class="indicator" data-slide="3" aria-label="Cassis"><span>04</span></button>
+
+        <button class="indicator" data-slide="4" aria-label="Pomme Rouge"><span>05</span></button>
+
+        <button class="indicator" data-slide="5" aria-label="Bitter"><span>06</span></button>
+
+      </div>
+
+    </div>
+
+    <a class="scroll-cue" href="#marque" aria-label="Défiler">
+
+      <span class="scroll-cue-line"></span>
+
+      <span data-i18n="hero.scroll">Défiler</span>
+
+    </a>
+
+  </section>
+
+
+
+  <!-- Flavor marquee -->
+
+  <div class="flavor-marquee" aria-hidden="true">
+
+    <div class="flavor-marquee-track">
+
+      <span><i class="dot"></i>Ananas</span><span><i class="dot"></i>Citron</span><span><i class="dot"></i>Fraise</span><span><i class="dot"></i>Orange</span><span><i class="dot"></i>Menthe</span><span><i class="dot"></i>Pomme Verte</span><span><i class="dot"></i>Bitter</span><span><i class="dot"></i>Cassis</span><span><i class="dot"></i>Grenadine</span><span><i class="dot"></i>P?che</span><span><i class="dot"></i>Cerise</span><span><i class="dot"></i>Framboise</span><span><i class="dot"></i>Depuis 1928</span>
+
+      <span><i class="dot"></i>Ananas</span><span><i class="dot"></i>Citron</span><span><i class="dot"></i>Fraise</span><span><i class="dot"></i>Orange</span><span><i class="dot"></i>Menthe</span><span><i class="dot"></i>Pomme Verte</span><span><i class="dot"></i>Bitter</span><span><i class="dot"></i>Cassis</span><span><i class="dot"></i>Grenadine</span><span><i class="dot"></i>P?che</span><span><i class="dot"></i>Cerise</span><span><i class="dot"></i>Framboise</span><span><i class="dot"></i>Depuis 1928</span>
+
+    </div>
+
+  </div>
+
+  <!-- MARQUE / INTRO -->
+
+  <section class="section marque" id="marque">
+
+    <div class="container marque-grid">
+
+      <div class="marque-visual reveal">
+
+        <div class="marque-visual-frame">
+
+          <img src="assets/images/fichier_produit_388.jpg" alt="L'Exquise - Depuis 1928" class="marque-img" />
+
+          <div class="marque-badge">
+
+            <span class="marque-badge-top">Depuis</span>
+
+            <span class="marque-badge-year">1928</span>
+
+            <span class="marque-badge-bot">Tlemcen</span>
+
+          </div>
+
+        </div>
+
+        <div class="marque-visual-note">
+
+          <span class="note-line"></span>
+
+          <p data-i18n="marque.note">Une passion familiale, transmise de génération en génération.</p>
+
+        </div>
+
+      </div>
+
+      <div class="marque-content reveal">
+
+        <p class="eyebrow"><span class="line"></span><span data-i18n="marque.eyebrow">La marque</span></p>
+
+        <h2 class="section-title" data-i18n="marque.title">Presque un siècle de <em>passion &amp; de goût.</em></h2>
+
+        <p class="lead" data-i18n="marque.lead">C'est depuis presque un siècle que l'entreprise familiale l'EXQUISE se passionne sans limites pour les procédés de fabrication des boissons rafraîchissantes, parvenant ainsi à élaborer des produits d'une grande qualité.</p>
+
+        <p class="body-text" data-i18n="marque.p2">Ayant débuté avec le volet des boissons gazeuses, l'éventail des produits l'EXQUISE n'a cessé de croître et s'est enrichi de nouvelles gammes, comme celle des sirops à titre d'exemple. Chaque boisson est le fruit d'une sélection minutieuse des ingrédients et d'un respect scrupuleux des normes sanitaires.</p>
+
+        <div class="marque-pillars">
+
+          <div class="pillar">
+
+            <span class="pillar-icon">
+
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 3v18M5 7c2-2 5-2 7 0s5 2 7 0M5 12c2-2 5-2 7 0s5 2 7 0M5 17c2-2 5-2 7 0s5 2 7 0" stroke="currentColor" stroke-width="1.2"/></svg>
+
+            </span>
+
+            <div><h4 data-i18n="pillar.1.t">Authentique</h4><p data-i18n="pillar.1.p">Des recettes fidèles à l'esprit originel.</p></div>
+
+          </div>
+
+          <div class="pillar">
+
+            <span class="pillar-icon">
+
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 3 13.8 8.2 19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3Z" stroke="currentColor" stroke-width="1.2"/><path d="M18.5 14l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8.8-2.2Z" stroke="currentColor" stroke-width="1"/></svg>
+
+            </span>
+
+            <div><h4 data-i18n="pillar.2.t">Qualité</h4><p data-i18n="pillar.2.p">Une exigence permanente, de la source à la bouteille.</p></div>
+
+          </div>
+
+        </div>
+
+        <a href="histoire.html" class="link-arrow" data-i18n="marque.cta">Découvrir notre histoire <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M5 12h14m-6-5 5 5-5 5" stroke="currentColor" stroke-width="1.5"/></svg></a>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- SPLASH SHOWCASE -->
+
+  <section class="splash-showcase">
+
+    <div class="container">
+
+      <div class="section-head section-head--row reveal">
+
+        <div>
+
+          <p class="eyebrow"><span class="line"></span>Expérience visuelle</p>
+
+          <h2 class="section-title">L'éclat du <em>goût.</em></h2>
+
+        </div>
+
+        <p class="section-lead">Chaque saveur L'EXQUISE est une explosion de fraîcheur, de couleur et de plaisir.</p>
+
+      </div>
+
+      <div class="splash-grid splash-grid--6">
+        <figure class="splash-card splash-card--big reveal" style="--sc:#F6E85A;--sc2:#2a5a18;transition-delay:.05s">
+          <div class="splash-card-media"><div class="splash-card-glow"></div><img src="assets/images/splash-citron.png" alt="Soda Citron L'Exquise splash" loading="lazy"></div>
+          <figcaption><span>Citron</span></figcaption>
+        </figure>
+        <figure class="splash-card reveal" style="--sc:#FFB14A;--sc2:#7a2a08;transition-delay:.1s">
+          <div class="splash-card-media"><div class="splash-card-glow"></div><img src="assets/images/splash-orange.png" alt="Soda Orange L'Exquise splash" loading="lazy"></div>
+          <figcaption><span>Orange</span></figcaption>
+        </figure>
+        <figure class="splash-card reveal" style="--sc:#D07AE8;--sc2:#3a124f;transition-delay:.18s">
+          <div class="splash-card-media"><div class="splash-card-glow"></div><img src="assets/images/splash-cassis.png" alt="Soda Cassis L'Exquise splash" loading="lazy"></div>
+          <figcaption><span>Cassis</span></figcaption>
+        </figure>
+        <figure class="splash-card reveal" style="--sc:#9AF06A;--sc2:#1a4a16;transition-delay:.26s">
+          <div class="splash-card-media"><div class="splash-card-glow"></div><img src="assets/images/splash-pomme-verte.png" alt="Soda Pomme Verte L'Exquise splash" loading="lazy"></div>
+          <figcaption><span>Pomme Verte</span></figcaption>
+        </figure>
+        <figure class="splash-card reveal" style="--sc:#FF6A5A;--sc2:#6a1210;transition-delay:.34s">
+          <div class="splash-card-media"><div class="splash-card-glow"></div><img src="assets/images/splash-pomme-rouge.png" alt="Soda Pomme Rouge L'Exquise splash" loading="lazy"></div>
+          <figcaption><span>Pomme Rouge</span></figcaption>
+        </figure>
+        <figure class="splash-card reveal" style="--sc:#FF4A4A;--sc2:#5a0e0e;transition-delay:.42s">
+          <div class="splash-card-media"><div class="splash-card-glow"></div><img src="assets/images/splash-bitter.png" alt="Soda Bitter L'Exquise splash" loading="lazy"></div>
+          <figcaption><span>Bitter</span></figcaption>
+        </figure>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- PRODUITS -->
+
+  <section class="section products" id="produits">
+
+    <div class="container">
+
+      <div class="section-head section-head--row reveal">
+
+        <div>
+
+          <p class="eyebrow"><span class="line"></span><span data-i18n="prod.eyebrow">Nos créations</span></p>
+
+          <h2 class="section-title" data-i18n="prod.title">Des saveurs qui <em>marquent les esprits.</em></h2>
+
+        </div>
+
+        <p class="section-lead" data-i18n="prod.lead">Des boissons gazeuses iconiques aux sirops authentiques, chaque recette L'EXQUISE est une invitation au plaisir.</p>
+
+      </div>
+
+
+
+      <div class="product-tabs reveal" role="tablist" aria-label="Catégories de produits">
+
+        <button class="tab-btn active" data-tab="sodas" role="tab" aria-selected="true">Sodas</button>
+
+        <button class="tab-btn" data-tab="sirops" role="tab" aria-selected="false">Sirops</button>
+
+      </div>
+
+
+
+      <div class="product-grid" id="productGrid">
+
+        <!-- SODAS -->
+
+        <article class="product-card reveal" data-cat="sodas" style="--accent:#F2A93B;">
+
+          <div class="product-card-media">
+
+            <div class="product-card-bg"></div><div class="shine"></div>
+
+            <div class="product-fizz" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div><div class="product-hover"><span>Découvrir</span></div>
+
+            <img src="assets/produits/fichier_produit_389.jpg" alt="Soda Ananas L'Exquise" class="product-img" loading="lazy" />
+
+            <div class="product-card-tag">Soda</div>
+
+          </div>
+
+          <div class="product-card-body">
+
+            <p class="product-flavor">Tropical &amp; fruité</p>
+
+            <h3 class="product-name">Ananas</h3>
+
+            <p class="product-desc">Exotique, fruitée et intense — une invitation au voyage.</p>
+
+            <span class="product-formats">PET 33cl &bull; 1L &bull; 2L</span>
+
+          </div>
+
+        </article>
+
+        <article class="product-card reveal" data-cat="sodas" style="--accent:#E86A7A;">
+
+          <div class="product-card-media">
+
+            <div class="product-card-bg"></div><div class="shine"></div>
+
+            <div class="product-fizz" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div><div class="product-hover"><span>Découvrir</span></div>
+
+            <img src="assets/produits/fichier_produit_259.jpg" alt="Soda Fraise L'Exquise" class="product-img" loading="lazy" />
+
+            <div class="product-card-tag">Soda</div>
+
+          </div>
+
+          <div class="product-card-body">
+
+            <p class="product-flavor">Fruits rouges</p>
+
+            <h3 class="product-name">Fraise</h3>
+
+            <p class="product-desc">La douceur des fruits rouges, le bonheur du printemps.</p>
+
+            <span class="product-formats">PET 33cl &bull; 1L &bull; 2L</span>
+
+          </div>
+
+        </article>
+
+        <article class="product-card reveal" data-cat="sodas" style="--accent:#F5C84C;">
+
+          <div class="product-card-media">
+
+            <div class="product-card-bg"></div><div class="shine"></div>
+
+            <div class="product-fizz" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div><div class="product-hover"><span>Découvrir</span></div>
+
+            <img src="assets/produits/fichier_produit_277.jpg" alt="Soda Citron L'Exquise" class="product-img" loading="lazy" />
+
+            <div class="product-card-tag">Soda</div>
+
+          </div>
+
+          <div class="product-card-body">
+
+            <p class="product-flavor">Agrumes &amp; fraîcheur</p>
+
+            <h3 class="product-name">Citron</h3>
+
+            <p class="product-desc">Pétillante et intense, l'essence du rafraîchissement.</p>
+
+            <span class="product-formats">PET 33cl &bull; 1L &bull; 2L</span>
+
+          </div>
+
+        </article>
+
+        <article class="product-card reveal" data-cat="sodas" style="--accent:#F28C28;">
+
+          <div class="product-card-media">
+
+            <div class="product-card-bg"></div><div class="shine"></div>
+
+            <div class="product-fizz" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div><div class="product-hover"><span>Découvrir</span></div>
+
+            <img src="assets/produits/fichier_produit_274.jpg" alt="Soda Orange L'Exquise" class="product-img" loading="lazy" />
+
+            <div class="product-card-tag">Soda</div>
+
+          </div>
+
+          <div class="product-card-body">
+
+            <p class="product-flavor">Méditerranéen</p>
+
+            <h3 class="product-name">Orange</h3>
+
+            <p class="product-desc">Classique et indémodable, le goût de notre enfance.</p>
+
+            <span class="product-formats">PET 33cl &bull; 1L &bull; 2L</span>
+
+          </div>
+
+        </article>
+
+        <article class="product-card reveal" data-cat="sodas" style="--accent:#7BC67B;">
+
+          <div class="product-card-media">
+
+            <div class="product-card-bg"></div><div class="shine"></div>
+
+            <div class="product-fizz" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div><div class="product-hover"><span>Découvrir</span></div>
+
+            <img src="assets/produits/fichier_produit_283.jpg" alt="Soda Pomme Verte L'Exquise" class="product-img" loading="lazy" />
+
+            <div class="product-card-tag">Soda</div>
+
+          </div>
+
+          <div class="product-card-body">
+
+            <p class="product-flavor">Vif &amp; fruité</p>
+
+            <h3 class="product-name">Pomme Verte</h3>
+
+            <p class="product-desc">Léger et goûteux, un juste équilibre de fraîcheur.</p>
+
+            <span class="product-formats">PET 33cl &bull; 1L &bull; 2L</span>
+
+          </div>
+
+        </article>
+
+        <article class="product-card reveal" data-cat="sodas" style="--accent:#C9A46A;">
+
+          <div class="product-card-media">
+
+            <div class="product-card-bg"></div><div class="shine"></div>
+
+            <div class="product-fizz" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div><div class="product-hover"><span>Découvrir</span></div>
+
+            <img src="assets/produits/fichier_produit_280.jpg" alt="Soda Nature L'Exquise" class="product-img" loading="lazy" />
+
+            <div class="product-card-tag">Soda</div>
+
+          </div>
+
+          <div class="product-card-body">
+
+            <p class="product-flavor">L'original</p>
+
+            <h3 class="product-name">Nature</h3>
+
+            <p class="product-desc">Artisanal, à base d'extrait naturel de citron. Un classique.</p>
+
+            <span class="product-formats">PET 33cl &bull; 1L &bull; 2L</span>
+
+          </div>
+
+        </article>
+
+
+
+        <!-- SIROPS -->
+
+        <article class="product-card reveal" data-cat="sirops" style="--accent:#D64545; display:none;">
+
+          <div class="product-card-media">
+
+            <div class="product-card-bg"></div><div class="shine"></div>
+
+            <div class="product-fizz" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div><div class="product-hover"><span>Découvrir</span></div>
+
+            <img src="assets/produits/fichier_produit_335.jpg" alt="Sirop Fraise L'Exquise" class="product-img" loading="lazy" />
+
+            <div class="product-card-tag">Sirop</div>
+
+          </div>
+
+          <div class="product-card-body">
+
+            <p class="product-flavor">Fruits rouges</p>
+
+            <h3 class="product-name">Fraise</h3>
+
+            <p class="product-desc">La douceur des fruits rouges, finement préparée.</p>
+
+            <span class="product-formats">Verre 1L &bull; Plastique 0,9L</span>
+
+          </div>
+
+        </article>
+
+        <article class="product-card reveal" data-cat="sirops" style="--accent:#F2C14E; display:none;">
+
+          <div class="product-card-media">
+
+            <div class="product-card-bg"></div><div class="shine"></div>
+
+            <div class="product-fizz" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div><div class="product-hover"><span>Découvrir</span></div>
+
+            <img src="assets/produits/fichier_produit_333.jpg" alt="Sirop Citron L'Exquise" class="product-img" loading="lazy" />
+
+            <div class="product-card-tag">Sirop</div>
+
+          </div>
+
+          <div class="product-card-body">
+
+            <p class="product-flavor">Agrumes</p>
+
+            <h3 class="product-name">Citron</h3>
+
+            <p class="product-desc">La citronnade idéale pour les longues journées d'été.</p>
+
+            <span class="product-formats">Verre 1L &bull; Plastique 0,9L</span>
+
+          </div>
+
+        </article>
+
+        <article class="product-card reveal" data-cat="sirops" style="--accent:#7CB86A; display:none;">
+
+          <div class="product-card-media">
+
+            <div class="product-card-bg"></div><div class="shine"></div>
+
+            <div class="product-fizz" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div><div class="product-hover"><span>Découvrir</span></div>
+
+            <img src="assets/produits/fichier_produit_338.jpg" alt="Sirop Menthe L'Exquise" class="product-img" loading="lazy" />
+
+            <div class="product-card-tag">Sirop</div>
+
+          </div>
+
+          <div class="product-card-body">
+
+            <p class="product-flavor">Fraîcheur intense</p>
+
+            <h3 class="product-name">Menthe</h3>
+
+            <p class="product-desc">Macéré depuis la menthe fraîche, un classique rafraîchissant.</p>
+
+            <span class="product-formats">Verre 1L &bull; Plastique 0,9L</span>
+
+          </div>
+
+        </article>
+
+        <article class="product-card reveal" data-cat="sirops" style="--accent:#C23B4A; display:none;">
+
+          <div class="product-card-media">
+
+            <div class="product-card-bg"></div><div class="shine"></div>
+
+            <div class="product-fizz" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div><div class="product-hover"><span>Découvrir</span></div>
+
+            <img src="assets/produits/fichier_produit_336.jpg" alt="Sirop Grenadine L'Exquise" class="product-img" loading="lazy" />
+
+            <div class="product-card-tag">Sirop</div>
+
+          </div>
+
+          <div class="product-card-body">
+
+            <p class="product-flavor">Gourmand &amp; fruité</p>
+
+            <h3 class="product-name">Grenadine</h3>
+
+            <p class="product-desc">Un sirop d'une rare finesse, apprécié des connaisseurs.</p>
+
+            <span class="product-formats">Verre 1L &bull; Plastique 0,9L</span>
+
+          </div>
+
+        </article>
+
+        <article class="product-card reveal" data-cat="sirops" style="--accent:#F59A52; display:none;">
+
+          <div class="product-card-media">
+
+            <div class="product-card-bg"></div><div class="shine"></div>
+
+            <div class="product-fizz" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div><div class="product-hover"><span>Découvrir</span></div>
+
+            <img src="assets/produits/fichier_produit_342.jpg" alt="Sirop Pêche L'Exquise" class="product-img" loading="lazy" />
+
+            <div class="product-card-tag">Sirop</div>
+
+          </div>
+
+          <div class="product-card-body">
+
+            <p class="product-flavor">Velouté &amp; solaire</p>
+
+            <h3 class="product-name">Pêche</h3>
+
+            <p class="product-desc">La saveur ensoleillée de l'été, douce et délicieuse.</p>
+
+            <span class="product-formats">Verre 1L &bull; Plastique 0,9L</span>
+
+          </div>
+
+        </article>
+
+        <article class="product-card reveal" data-cat="sirops" style="--accent:#7A4AA0; display:none;">
+
+          <div class="product-card-media">
+
+            <div class="product-card-bg"></div><div class="shine"></div>
+
+            <div class="product-fizz" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div><div class="product-hover"><span>Découvrir</span></div>
+
+            <img src="assets/produits/fichier_produit_331.jpg" alt="Sirop Cassis L'Exquise" class="product-img" loading="lazy" />
+
+            <div class="product-card-tag">Sirop</div>
+
+          </div>
+
+          <div class="product-card-body">
+
+            <p class="product-flavor">Intense &amp; fruité</p>
+
+            <h3 class="product-name">Cassis</h3>
+
+            <p class="product-desc">Des baies méticuleusement sélectionnées, un arôme unique.</p>
+
+            <span class="product-formats">Verre 1L &bull; Plastique 0,9L</span>
+
+          </div>
+
+        </article>
+
+      </div>
+
+
+
+      <div class="section-cta reveal">
+
+        <a href="produits.html" class="btn btn-primary">Voir tous les produits</a>
+
+        <p class="section-cta-note">9 sodas &bull; 11 sirops &bull; L'authenticité L'EXQUISE</p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+
+  <!-- SIGNATURE / CITATION IMMERSIVE -->
+
+  <section class="signature-banner">
+
+    <div class="signature-banner-media" aria-hidden="true">
+
+      <img src="assets/images/fichier_produit_386.jpg" alt="" />
+
+      <div class="signature-banner-overlay"></div>
+
+    </div>
+
+    <div class="container signature-banner-inner reveal">
+
+      <p class="eyebrow eyebrow--light"><span class="line"></span>La promesse L'EXQUISE</p>
+
+      <h2 class="signature-quote">« Authentique, naturelle,<br><em>pétillante de vie.</em> »</h2>
+
+      <p class="signature-sub">De la source à la bouteille, chaque gorgée perpétue un savoir-faire né à Tlemcen en 1928.</p>
+
+    </div>
+
+  </section>
+
+
+
+  <!-- SAVOIR-FAIRE / QUALITÉ -->
+
+  <section class="section craft" id="savoir-faire">
+
+    <div class="container craft-grid">
+
+      <div class="craft-content reveal">
+
+        <p class="eyebrow"><span class="line"></span>Notre savoir-faire</p>
+
+        <h2 class="section-title">La qualité comme <em>héritage.</em></h2>
+
+        <p class="lead">Depuis plusieurs générations, l'EXQUISE cultive sa notoriété et adapte ses procédés de fabrication aux dernières technologies, tout en respectant mère Nature.</p>
+
+        <div class="craft-points">
+
+          <div class="craft-point">
+
+            <span class="craft-point-num">01</span>
+
+            <div>
+
+              <h4>Une eau d'exception</h4>
+
+              <p>Puisée directement dans une nappe phréatique à 260m de profondeur, indemne de toute pollution, puis traitée avec un suivi sanitaire permanent.</p>
+
+            </div>
+
+          </div>
+
+          <div class="craft-point">
+
+            <span class="craft-point-num">02</span>
+
+            <div>
+
+              <h4>Monitoring du process</h4>
+
+              <p>Un contrôle continu de la production, de l'approvisionnement en matières premières jusqu'à la commercialisation des produits finis.</p>
+
+            </div>
+
+          </div>
+
+          <div class="craft-point">
+
+            <span class="craft-point-num">03</span>
+
+            <div>
+
+              <h4>Engagement qualité</h4>
+
+              <p>L'EXQUISE s'est engagée dans la démarche HACCP, un système de gestion conçu pour garantir la sécurité alimentaire et la qualité de l'eau.</p>
+
+            </div>
+
+          </div>
+
+        </div>
+
+        <div class="craft-cert">
+
+          <img src="assets/images/haccp-logo.png" alt="HACCP" class="craft-cert-logo" />
+
+          <p>Démarche HACCP — sécurité alimentaire &amp; contrôle de la qualité de l'eau.</p>
+
+        </div>
+
+      </div>
+
+      <div class="craft-visual reveal">
+
+        <div class="craft-photo craft-photo--a">
+
+          <img src="assets/images/brochure-1.jpg" alt="Savoir-faire L'Exquise" />
+
+        </div>
+
+        <div class="craft-photo craft-photo--b">
+
+          <img src="assets/images/brochure-2.jpg" alt="Production L'Exquise" />
+
+        </div>
+
+        <div class="craft-photo craft-photo--c">
+
+          <img src="assets/images/portfolio-detail-img-3.png" alt="L'Exquise qualité" />
+
+        </div>
+
+        <div class="craft-stamp" aria-hidden="true">
+
+          <span>Qualité</span>
+
+          <strong>1928</strong>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+
+  <!-- ACTUALITÉS -->
+
+  <section class="section news" id="actualites">
+
+    <div class="container">
+
+      <div class="section-head section-head--row reveal">
+
+        <div>
+
+          <p class="eyebrow"><span class="line"></span>Actualités</p>
+
+          <h2 class="section-title">La vie de <em>la marque.</em></h2>
+
+        </div>
+
+        <p class="section-lead">Nouveautés, événements et moments forts qui font battre le cœur d'L'EXQUISE.</p>
+
+      </div>
+
+      <div class="news-grid">
+
+        <article class="news-card reveal">
+
+          <div class="news-card-media">
+
+            <img src="assets/images/fichier_produit_355.jpg" alt="Bonne année 2023" loading="lazy" />
+
+          </div>
+
+          <div class="news-card-body">
+
+            <p class="news-date">01 Janvier 2023</p>
+
+            <h3 class="news-title">Bonne année 2023</h3>
+
+            <p class="news-excerpt">A l'occasion de la nouvelle année, nous vous présentons nos meilleurs vœux de bonheur, santé et réussite.</p>
+
+          </div>
+
+        </article>
+
+        <article class="news-card reveal">
+
+          <div class="news-card-media">
+
+            <img src="assets/images/fichier_produit_17.jpg" alt="Lancement du nouveau site" loading="lazy" />
+
+          </div>
+
+          <div class="news-card-body">
+
+            <p class="news-date">02 Décembre 2018</p>
+
+            <h3 class="news-title">Lancement du nouveau site</h3>
+
+            <p class="news-excerpt">L'entreprise L'EXQUISE vous accueille sur sa nouvelle plate-forme web, à l'occasion de la célébration des 90 ans de son existence.</p>
+
+          </div>
+
+        </article>
+
+        <article class="news-card reveal">
+
+          <div class="news-card-media">
+
+            <img src="assets/images/fichier_produit_15.jpg" alt="Salon Djazagro 2017" loading="lazy" />
+
+          </div>
+
+          <div class="news-card-body">
+
+            <p class="news-date">09 Avril 2017</p>
+
+            <h3 class="news-title">Participation au salon "Djazagro 2017"</h3>
+
+            <p class="news-excerpt">L'entreprise l'EXQUISE a exposé son éventail de produits et ses dernières innovations au salon Djazagro.</p>
+
+          </div>
+
+        </article>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+
+  <!-- CONTACT CTA / PARTENAIRE -->
+
+  <section class="section partner-cta" id="partenaires">
+
+    <div class="container partner-cta-grid">
+
+      <div class="partner-cta-content reveal">
+
+        <p class="eyebrow"><span class="line"></span>Distributeurs &amp; partenaires</p>
+
+        <h2 class="section-title">Grandissons <em>ensemble.</em></h2>
+
+        <p class="lead">Vous êtes distributeur, revendeur ou professionnel ? Rejoignez le réseau L'EXQUISE et partagez une marque authentique, aimée depuis 1928.</p>
+
+        <div class="partner-points">
+
+          <span class="partner-point">Une marque patrimoniale</span>
+
+          <span class="partner-point">Des produits de qualité</span>
+
+          <span class="partner-point">Un savoir-faire algérien</span>
+
+        </div>
+
+        <a href="contact.html" class="btn btn-primary">Devenir partenaire</a>
+
+      </div>
+
+      <div class="partner-cta-visual reveal">
+
+        <div class="partner-card">
+
+          <img src="assets/images/fichier_produit_384.jpg" alt="Boissons L'Exquise" />
+
+          <div class="partner-card-overlay">
+
+            <div class="partner-card-inner">
+
+              <img src="assets/images/logo-white2.png" alt="L'Exquise" class="partner-card-logo" />
+
+              <p>Tlemcen, Algérie</p>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+
+  <!-- FOOTER -->
+
+  <footer class="site-footer" id="footer">
+
+    <div class="container footer-grid">
+
+      <div class="footer-brand">
+
+        <img src="assets/images/logo-white2.png" alt="L'Exquise 1928" class="footer-logo" />
+
+        <p class="footer-tag">Authentique, naturelle, pétillante.<br>Une marque de Tlemcen depuis 1928.</p>
+
+        <div class="footer-socials">
+
+          <a href="https://www.facebook.com/Lexquise-426333004399846/" target="_blank" rel="noopener" aria-label="Facebook" class="social-link">
+
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5.02 3.66 9.18 8.44 9.94v-7.03H7.9v-2.91h2.54V9.85c0-2.52 1.49-3.92 3.78-3.92 1.1 0 2.24.2 2.24.2v2.47H15.2c-1.24 0-1.63.78-1.63 1.58v1.88h2.78l-.44 2.91h-2.34V20A10 10 0 0 0 22 12.06Z"/></svg>
+
+          </a>
+
+          <a href="https://twitter.com/exquise1928" target="_blank" rel="noopener" aria-label="X / Twitter" class="social-link">
+
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+
+          </a>
+
+        </div>
+
+      </div>
+
+      <div class="footer-col">
+
+        <h4 class="footer-title">Navigation</h4>
+
+        <ul class="footer-links">
+
+          <li><a href="index.html">Accueil</a></li>
+
+          <li><a href="histoire.html">Notre Histoire</a></li>
+
+          <li><a href="produits.html">Nos Produits</a></li>
+
+          <li><a href="index.html#savoir-faire">Savoir-faire</a></li>
+
+          <li><a href="contact.html">Contact</a></li>
+
+        </ul>
+
+      </div>
+
+      <div class="footer-col">
+
+        <h4 class="footer-title">Produits</h4>
+
+        <ul class="footer-links">
+
+          <li><a href="produits.html#sodas">Sodas</a></li>
+
+          <li><a href="produits.html#sirops">Sirops</a></li>
+
+          <li><a href="contact.html">Devenir partenaire</a></li>
+
+        </ul>
+
+      </div>
+
+      <div class="footer-col">
+
+        <h4 class="footer-title">Contact</h4>
+
+        <ul class="footer-contact">
+
+          <li><span class="fc-label">Adresse</span><span>Desserte n°05 – BP N°959, Zone Industrielle de Chetouane, 13000, Tlemcen – Algérie</span></li>
+
+          <li><span class="fc-label">Téléphone</span><a href="tel:+21343276521">+213 (0)43 27 65 21 / 22 / 23 / 24</a></li>
+
+          <li><span class="fc-label">Email</span><a href="mailto:contact@exquise1928.com">contact@exquise1928.com</a></li>
+
+        </ul>
+
+      </div>
+
+    </div>
+
+    <div class="container footer-bottom">
+
+      <p>© 2026 L'EXQUISE 1928. Tous droits réservés.</p>
+
+      <p class="footer-made">Fièrement fabriqué à Tlemcen, Algérie.</p>
+
+    </div>
+
+  </footer>
+
+<script src="app.js"></script>
+
+</body>
+
+</html>
+
