@@ -2436,3 +2436,9 @@ body { background: radial-gradient(ellipse at top, #FFF9F0 0%, #F7F3EC 35%, #F1E
   .hero-flash, .hero-flash *{ animation:none !important; transition:none !important; }
   .hero-v2 .hero-slide.flash-enter{ animation:none !important; }
 }
+
+/* RTL / Arabic support */
+html[dir=rtl] body{ font-family: Tahoma, Arial, 'Segoe UI', sans-serif; }
+html[dir=rtl] .hero-text, html[dir=rtl] .section-head, html[dir=rtl] .story-copy, html[dir=rtl] .catalog-note, html[dir=rtl] .footer-brand p, html[dir=rtl] .footer-col a, html[dir=rtl] .footer-col li{ text-align:right; }
+html[dir=rtl] .hero-actions, html[dir=rtl] .lang-switcher, html[dir=rtl] .tabs{ direction:rtl; }
+html[dir=rtl] .nav-links a{ letter-spacing:0; }
