@@ -6,6 +6,36 @@
   const $ = (s, ctx = document) => ctx.querySelector(s);
   const $$ = (s, ctx = document) => Array.from(ctx.querySelectorAll(s));
 
+  function getLang(){ return (document.documentElement.lang || localStorage.getItem('exquise_lang') || 'fr'); }
+
+
+  const heroSubsByLang = {
+  "fr": [
+    "Soda Orange — L'éclat méditerranéen, intense et rafraîchissant.",
+    "Soda Citron — Une fraîcheur pétillante, vive et naturelle.",
+    "Soda Pomme Verte — Le croquant fruité, léger et désaltérant.",
+    "Soda Cassis — L'intensité fruitée, profonde et gourmande.",
+    "Soda Pomme Rouge — La douceur fruitée, généreuse et rafraîchissante.",
+    "Soda Bitter — Le caractère affirmé, entre amertume et élégance."
+  ],
+  "en": [
+    "Orange Soda — A Mediterranean burst, intense and refreshing.",
+    "Lemon Soda — A sparkling freshness, lively and natural.",
+    "Green Apple Soda — Crisp, fruity, light and thirst-quenching.",
+    "Blackcurrant Soda — Deep, fruity intensity with a gourmet touch.",
+    "Red Apple Soda — Fruity sweetness, generous and refreshing.",
+    "Bitter Soda — A bold character, between bitterness and elegance."
+  ],
+  "ar": [
+    "صودا البرتقال — إشراقة متوسطية، مكثفة ومنعشة.",
+    "صودا الليمون — انتعاش فوار، حي وطبيعي.",
+    "صودا التفاح الأخضر — قرمشة فاكهية، خفيفة ومرطبة.",
+    "صودا الكشمش الأسود — كثافة فاكهية عميقة ولذيذة.",
+    "صودا التفاح الأحمر — حلاوة فاكهية سخية ومنعشة.",
+    "صودا بيتر — طابع قوي، بين المرارة والأناقة."
+  ]
+};
+
   /* ---------- INTRO ---------- */
   const intro = $('#intro');
   const body = document.body;
@@ -128,7 +158,7 @@
     if (heroSub) {
       heroSub.style.opacity = '0';
       setTimeout(() => {
-        const lang = getLang();
+        const lang = (typeof getLang==='function'?getLang():(document.documentElement.lang||'fr'));
         const subs = heroSubsByLang[lang] || heroSubsByLang.fr;
         const fromSlide = (lang === 'fr' && slides[currentSlide] && slides[currentSlide].dataset) ? slides[currentSlide].dataset.label : null;
         heroSub.textContent = fromSlide || subs[currentSlide] || subs[0];
@@ -153,7 +183,7 @@
     slides.forEach((sl,i)=>sl.classList.toggle('active', i===0));
     indicators.forEach((b,i)=>b.classList.toggle('active', i===0));
     if (heroSub) {
-      const lang = getLang();
+      const lang = (typeof getLang==='function'?getLang():(document.documentElement.lang||'fr'));
       const subs = heroSubsByLang[lang] || heroSubsByLang.fr;
       heroSub.textContent = (lang === 'fr' && slides[0] && slides[0].dataset && slides[0].dataset.label) ? slides[0].dataset.label : (subs[0] || '');
     }
@@ -759,35 +789,6 @@
     "form.opt.other": "أخرى"
   }
 };
-
-  const heroSubsByLang = {
-  "fr": [
-    "Soda Orange — L'éclat méditerranéen, intense et rafraîchissant.",
-    "Soda Citron — Une fraîcheur pétillante, vive et naturelle.",
-    "Soda Pomme Verte — Le croquant fruité, léger et désaltérant.",
-    "Soda Cassis — L'intensité fruitée, profonde et gourmande.",
-    "Soda Pomme Rouge — La douceur fruitée, généreuse et rafraîchissante.",
-    "Soda Bitter — Le caractère affirmé, entre amertume et élégance."
-  ],
-  "en": [
-    "Orange Soda — A Mediterranean burst, intense and refreshing.",
-    "Lemon Soda — A sparkling freshness, lively and natural.",
-    "Green Apple Soda — Crisp, fruity, light and thirst-quenching.",
-    "Blackcurrant Soda — Deep, fruity intensity with a gourmet touch.",
-    "Red Apple Soda — Fruity sweetness, generous and refreshing.",
-    "Bitter Soda — A bold character, between bitterness and elegance."
-  ],
-  "ar": [
-    "صودا البرتقال — إشراقة متوسطية، مكثفة ومنعشة.",
-    "صودا الليمون — انتعاش فوار، حي وطبيعي.",
-    "صودا التفاح الأخضر — قرمشة فاكهية، خفيفة ومرطبة.",
-    "صودا الكشمش الأسود — كثافة فاكهية عميقة ولذيذة.",
-    "صودا التفاح الأحمر — حلاوة فاكهية سخية ومنعشة.",
-    "صودا بيتر — طابع قوي، بين المرارة والأناقة."
-  ]
-};
-
-  function getLang(){ return document.documentElement.lang || 'fr'; }
 
   function setLang(lang) {
     const dict = i18n[lang] || i18n.fr;
